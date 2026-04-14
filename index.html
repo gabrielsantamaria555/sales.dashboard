@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard de Ventas - Análisis Comercial Brasil</title>
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="./css/styles.css">
+    
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+</head>
+<body>
+    <!-- TOGGLE SIDEBAR (Mobile) -->
+    <button class="toggle-sidebar" aria-label="Abrir menú">☰</button>
+
+    <!-- CONTENEDOR PRINCIPAL -->
+    <div class="app-container">
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+            <!-- KPIs Mini en Sidebar -->
+            <div class="sidebar-section">
+                <h3 class="sidebar-title">KPIs Filtrados</h3>
+                <div class="sidebar-kpi-grid">
+                    <div class="sidebar-kpi">
+                        <div class="sidebar-kpi-label">Ventas</div>
+                        <div class="sidebar-kpi-value" id="sidebar-kpi-ventas">Cargando...</div>
+                    </div>
+                    <div class="sidebar-kpi">
+                        <div class="sidebar-kpi-label">Volumen</div>
+                        <div class="sidebar-kpi-value" id="sidebar-kpi-volumen">Cargando...</div>
+                    </div>
+                    <div class="sidebar-kpi">
+                        <div class="sidebar-kpi-label">Operaciones</div>
+                        <div class="sidebar-kpi-value" id="sidebar-kpi-operaciones">Cargando...</div>
+                    </div>
+                    <div class="sidebar-kpi">
+                        <div class="sidebar-kpi-label">Ticket Prom.</div>
+                        <div class="sidebar-kpi-value" id="sidebar-kpi-ticket">Cargando...</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- FILTROS -->
+            <div class="sidebar-section">
+                <h3 class="sidebar-title">Filtros</h3>
+
+                <div class="filter-group">
+                    <label class="filter-label">Estado</label>
+                    <select id="filtro-estado" class="filter-select">
+                        <option value="">-- Todos --</option>
+                    </select>
+                </div>
+
+                <div class="filter-group">
+                    <label class="filter-label">Región</label>
+                    <select id="filtro-region" class="filter-select">
+                        <option value="">-- Todos --</option>
+                    </select>
+                </div>
+
+                <div class="filter-group">
+                    <label class="filter-label">Vendedor</label>
+                    <select id="filtro-vendedor" class="filter-select">
+                        <option value="">-- Todos --</option>
+                    </select>
+                </div>
+
+                <div class="filter-group">
+                    <label class="filter-label">Producto</label>
+                    <select id="filtro-producto" class="filter-select">
+                        <option value="">-- Todos --</option>
+                    </select>
+                </div>
+
+                <button id="btn-clear-filters" class="button-clear-filters">Limpiar Filtros</button>
+            </div>
+
+            <!-- NAVEGACIÓN -->
+            <nav class="sidebar-nav">
+                <h3 class="sidebar-title">Navegación</h3>
+                <a href="#dashboard" class="nav-link">📊 Dashboard</a>
+                <a href="#datos" class="nav-link">📋 Datos</a>
+                <a href="#informes" class="nav-link">📄 Informes</a>
+                <a href="https://github.com" target="_blank" class="nav-link">🔗 GitHub</a>
+            </nav>
+        </aside>
+
+        <!-- CONTENIDO PRINCIPAL -->
+        <main class="dashboard-content">
+            <!-- HEADER -->
+            <header>
+                <h1>📊 Dashboard de Ventas - Análisis Comercial</h1>
+                <p class="subtitle">Período completo 2025 | Datos en tiempo real con filtros dinámicos</p>
+            </header>
+
+            <!-- KPI GRID -->
+            <div class="kpi-grid">
+                <div class="kpi-card">
+                    <div class="kpi-label">Ventas Totales</div>
+                    <div class="kpi-value" id="kpi-ventas">Cargando...</div>
+                    <div class="kpi-change">Total facturado</div>
+                </div>
+                <div class="kpi-card">
+                    <div class="kpi-label">Volumen Total</div>
+                    <div class="kpi-value" id="kpi-volumen">Cargando...</div>
+                    <div class="kpi-change">Toneladas vendidas</div>
+                </div>
+                <div class="kpi-card">
+                    <div class="kpi-label">Operaciones</div>
+                    <div class="kpi-value" id="kpi-operaciones">0</div>
+                    <div class="kpi-change">Transacciones realizadas</div>
+                </div>
+                <div class="kpi-card">
+                    <div class="kpi-label">Ticket Promedio</div>
+                    <div class="kpi-value" id="kpi-ticket">Cargando...</div>
+                    <div class="kpi-change">Por operación</div>
+                </div>
+            </div>
+
+            <!-- GRÁFICOS -->
+            <div class="chart-grid">
+                <div class="chart-card full-width">
+                    <h3 class="chart-title">📈 Evolución de Ventas Mensuales - Todo el Año 2025</h3>
+                    <div class="chart-container chart-container-full">
+                        <canvas id="timeSeriesChart"></canvas>
+                    </div>
+                </div>
+            </div>
+
+            <div class="chart-grid grid-2">
+                <div class="chart-card">
+                    <h3 class="chart-title">🌎 Facturación Total por Región Geográfica</h3>
+                    <div class="chart-container">
+                        <canvas id="regionChart"></canvas>
+                    </div>
+                </div>
+                <div class="chart-card">
+                    <h3 class="chart-title">📦 Top 10 Productos por Ingresos Generados</h3>
+                    <div class="chart-container">
+                        <canvas id="productsChart"></canvas>
+                    </div>
+                </div>
+            </div>
+
+            <!-- MAPA BRASIL (NUEVO) -->
+            <div class="chart-grid full-width">
+                <div class="chart-card">
+                    <h3 class="chart-title">🗺️ Mapa de Brasil - Ventas por Estado</h3>
+                    <div id="brazilMapContainer"></div>
+                </div>
+            </div>
+
+            <div class="chart-grid grid-2">
+                <div class="chart-card">
+                    <h3 class="chart-title">📊 Ranking de Estados por Volumen de Ventas</h3>
+                    <div id="mapContainer"></div>
+                </div>
+                <div class="chart-card">
+                    <h3 class="chart-title">👥 Performance de Vendedores - Facturación Total</h3>
+                    <div class="chart-container">
+                        <canvas id="sellersChart"></canvas>
+                    </div>
+                </div>
+            </div>
+
+            <div class="chart-grid grid-2">
+                <div class="chart-card">
+                    <h3 class="chart-title">🏢 Top 10 Clientes Estratégicos por Facturación</h3>
+                    <div class="chart-container">
+                        <canvas id="clientsChart"></canvas>
+                    </div>
+                </div>
+                <div class="chart-card">
+                    <h3 class="chart-title">💰 Precio Unitario Promedio por Producto ($/tn)</h3>
+                    <div class="chart-container">
+                        <canvas id="priceChart"></canvas>
+                    </div>
+                </div>
+            </div>
+
+            <div class="chart-grid grid-2">
+                <div class="chart-card">
+                    <h3 class="chart-title">📈 Distribución de Volumen por Familia de Productos</h3>
+                    <div class="chart-container chart-container-small">
+                        <canvas id="volumeChart"></canvas>
+                    </div>
+                </div>
+                <div class="chart-card">
+                    <h3 class="chart-title">📌 Número de Transacciones por Vendedor</h3>
+                    <div class="chart-container chart-container-small">
+                        <canvas id="operationsChart"></canvas>
+                    </div>
+                </div>
+            </div>
+
+            <!-- FOOTER -->
+            <footer>
+                <p>Dashboard generado con Chart.js | Datos 2025 | <a href="https://github.com" target="_blank" style="color: var(--accent-primary); text-decoration: none;">GitHub</a></p>
+            </footer>
+        </main>
+    </div>
+
+    <!-- SCRIPTS (ORDEN IMPORTANTE) -->
+    <script src="./js/utils.js"></script>
+    <script src="./js/charts.js"></script>
+    <script src="./js/brazil-map.js"></script>
+    <script src="./js/dashboard.js"></script>
+</body>
+</html>
