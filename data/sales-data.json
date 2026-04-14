@@ -1,4 +1,4 @@
-[
+﻿[
     {
         "Nro. Operación": "1",
         "Fecha Operación": "2/1/2025",
@@ -7,9 +7,9 @@
         "Estado": "Santa Catarina",
         "Región": "Sur",
         "Producto": "KMAX-019",
-        "Volumen [tn]": "0.62",
+        "Volumen [tn]": "0,62",
         "Precio unitario [$/tn]": "270",
-        "Monto Total [$]": "167.4"
+        "Monto Total [$]": "167,4"
     },
     {
         "Nro. Operación": "2",
@@ -19,7 +19,7 @@
         "Estado": "Santa Catarina",
         "Región": "Sur",
         "Producto": "PSOIL-015",
-        "Volumen [tn]": "4.42",
+        "Volumen [tn]": "4,42",
         "Precio unitario [$/tn]": "250",
         "Monto Total [$]": "1105"
     },
@@ -31,9 +31,9 @@
         "Estado": "Paraná",
         "Región": "Sur",
         "Producto": "NAZOE-009",
-        "Volumen [tn]": "6.83",
+        "Volumen [tn]": "6,83",
         "Precio unitario [$/tn]": "60",
-        "Monto Total [$]": "409.8"
+        "Monto Total [$]": "409,8"
     },
     {
         "Nro. Operación": "4",
@@ -43,7 +43,7 @@
         "Estado": "Río Grande del Sur",
         "Región": "Sur",
         "Producto": "NAZOE-009",
-        "Volumen [tn]": "3.41",
+        "Volumen [tn]": "3,41",
         "Precio unitario [$/tn]": "60",
         "Monto Total [$]": "205"
     },
@@ -55,7 +55,7 @@
         "Estado": "Minas Gerais",
         "Región": "Sudeste",
         "Producto": "PSOIL-015",
-        "Volumen [tn]": "2.62",
+        "Volumen [tn]": "2,62",
         "Precio unitario [$/tn]": "250",
         "Monto Total [$]": "655"
     },
@@ -67,7 +67,7 @@
         "Estado": "Río Grande del Sur",
         "Región": "Sur",
         "Producto": "KMAX-021",
-        "Volumen [tn]": "0.78",
+        "Volumen [tn]": "0,78",
         "Precio unitario [$/tn]": "180",
         "Monto Total [$]": "140"
     },
@@ -103,9 +103,9 @@
         "Estado": "Paraná",
         "Región": "Sur",
         "Producto": "KMAX-021",
-        "Volumen [tn]": "2.02",
+        "Volumen [tn]": "2,02",
         "Precio unitario [$/tn]": "180",
-        "Monto Total [$]": "363.6"
+        "Monto Total [$]": "363,6"
     },
     {
         "Nro. Operación": "10",
@@ -115,9 +115,9 @@
         "Estado": "Santa Catarina",
         "Región": "Sur",
         "Producto": "KMAX-021",
-        "Volumen [tn]": "2.23",
+        "Volumen [tn]": "2,23",
         "Precio unitario [$/tn]": "180",
-        "Monto Total [$]": "401.4"
+        "Monto Total [$]": "401,4"
     },
     {
         "Nro. Operación": "11",
@@ -129,7 +129,7 @@
         "Producto": "NAZOE-009",
         "Volumen [tn]": "4",
         "Precio unitario [$/tn]": "60",
-        "Monto Total [$]": "210.4"
+        "Monto Total [$]": "210,4"
     },
     {
         "Nro. Operación": "12",
@@ -139,7 +139,7 @@
         "Estado": "Santa Catarina",
         "Región": "Sur",
         "Producto": "NAZOE-009",
-        "Volumen [tn]": "0.7",
+        "Volumen [tn]": "0,7",
         "Precio unitario [$/tn]": "60",
         "Monto Total [$]": "42"
     },
@@ -151,9 +151,9 @@
         "Estado": "Río Grande del Sur",
         "Región": "Sur",
         "Producto": "KMAX-020",
-        "Volumen [tn]": "4.36",
+        "Volumen [tn]": "4,36",
         "Precio unitario [$/tn]": "370",
-        "Monto Total [$]": "1613.2"
+        "Monto Total [$]": "1613,2"
     },
     {
         "Nro. Operación": "14",
@@ -187,9 +187,9 @@
         "Estado": "Santa Catarina",
         "Región": "Sur",
         "Producto": "KMAX-021",
-        "Volumen [tn]": "0.97",
+        "Volumen [tn]": "0,97",
         "Precio unitario [$/tn]": "180",
-        "Monto Total [$]": "174.6"
+        "Monto Total [$]": "174,6"
     },
     {
         "Nro. Operación": "17",
@@ -211,9 +211,9 @@
         "Estado": "Santa Catarina",
         "Región": "Sur",
         "Producto": "PSOIL-016",
-        "Volumen [tn]": "4.51",
+        "Volumen [tn]": "4,51",
         "Precio unitario [$/tn]": "350",
-        "Monto Total [$]": "1578.5"
+        "Monto Total [$]": "1578,5"
     },
     {
         "Nro. Operación": "19",
@@ -223,7 +223,7 @@
         "Estado": "Santa Catarina",
         "Región": "Sur",
         "Producto": "KMAX-020",
-        "Volumen [tn]": "0.5",
+        "Volumen [tn]": "0,5",
         "Precio unitario [$/tn]": "370",
         "Monto Total [$]": "185"
     },
@@ -235,7 +235,7 @@
         "Estado": "Mato Grosso del Sur",
         "Región": "Centro-Oeste",
         "Producto": "NAZOE-009",
-        "Volumen [tn]": "2.66",
+        "Volumen [tn]": "2,66",
         "Precio unitario [$/tn]": "60",
         "Monto Total [$]": "160"
     },
@@ -247,7 +247,7 @@
         "Estado": "Santa Catarina",
         "Región": "Sur",
         "Producto": "NAZOE-009",
-        "Volumen [tn]": "5.2",
+        "Volumen [tn]": "5,2",
         "Precio unitario [$/tn]": "60",
         "Monto Total [$]": "312"
     },
@@ -283,7 +283,7 @@
         "Estado": "Paraná",
         "Región": "Sur",
         "Producto": "NAZOE-009",
-        "Volumen [tn]": "0.71",
+        "Volumen [tn]": "0,71",
         "Precio unitario [$/tn]": "60",
         "Monto Total [$]": "43"
     },
@@ -295,9 +295,9 @@
         "Estado": "Santa Catarina",
         "Región": "Sur",
         "Producto": "PSOIL-015",
-        "Volumen [tn]": "0.89",
+        "Volumen [tn]": "0,89",
         "Precio unitario [$/tn]": "250",
-        "Monto Total [$]": "222.5"
+        "Monto Total [$]": "222,5"
     },
     {
         "Nro. Operación": "26",
@@ -319,9 +319,9 @@
         "Estado": "Mato Grosso",
         "Región": "Centro-Oeste",
         "Producto": "PSOIL-017",
-        "Volumen [tn]": "3.58",
+        "Volumen [tn]": "3,58",
         "Precio unitario [$/tn]": "140",
-        "Monto Total [$]": "501.2"
+        "Monto Total [$]": "501,2"
     },
     {
         "Nro. Operación": "28",
@@ -333,7 +333,7 @@
         "Producto": "NAZOE-009",
         "Volumen [tn]": "3",
         "Precio unitario [$/tn]": "60",
-        "Monto Total [$]": "182.8"
+        "Monto Total [$]": "182,8"
     },
     {
         "Nro. Operación": "29",
@@ -343,7 +343,7 @@
         "Estado": "Río Grande del Sur",
         "Región": "Sur",
         "Producto": "NAZOE-007",
-        "Volumen [tn]": "0.68",
+        "Volumen [tn]": "0,68",
         "Precio unitario [$/tn]": "170",
         "Monto Total [$]": "116"
     },
@@ -403,9 +403,9 @@
         "Estado": "Minas Gerais",
         "Región": "Sudeste",
         "Producto": "NAZOE-009",
-        "Volumen [tn]": "2.52",
+        "Volumen [tn]": "2,52",
         "Precio unitario [$/tn]": "60",
-        "Monto Total [$]": "151.2"
+        "Monto Total [$]": "151,2"
     },
     {
         "Nro. Operación": "35",
@@ -427,7 +427,7 @@
         "Estado": "Mato Grosso",
         "Región": "Centro-Oeste",
         "Producto": "NAZOE-009",
-        "Volumen [tn]": "0.56",
+        "Volumen [tn]": "0,56",
         "Precio unitario [$/tn]": "60",
         "Monto Total [$]": "34"
     },
@@ -463,9 +463,9 @@
         "Estado": "Bahía",
         "Región": "Nordeste",
         "Producto": "NAZOE-007",
-        "Volumen [tn]": "0.95",
+        "Volumen [tn]": "0,95",
         "Precio unitario [$/tn]": "170",
-        "Monto Total [$]": "161.5"
+        "Monto Total [$]": "161,5"
     },
     {
         "Nro. Operación": "40",
@@ -487,7 +487,7 @@
         "Estado": "Río Grande del Sur",
         "Región": "Sur",
         "Producto": "KMAX-019",
-        "Volumen [tn]": "6.72",
+        "Volumen [tn]": "6,72",
         "Precio unitario [$/tn]": "270",
         "Monto Total [$]": "1.814"
     },
@@ -525,7 +525,7 @@
         "Producto": "KMAX-021",
         "Volumen [tn]": "2",
         "Precio unitario [$/tn]": "180",
-        "Monto Total [$]": "376.8"
+        "Monto Total [$]": "376,8"
     },
     {
         "Nro. Operación": "45",
@@ -535,7 +535,7 @@
         "Estado": "São Paulo",
         "Región": "Sudeste",
         "Producto": "KMAX-019",
-        "Volumen [tn]": "3.28",
+        "Volumen [tn]": "3,28",
         "Precio unitario [$/tn]": "270",
         "Monto Total [$]": "886"
     },
@@ -547,7 +547,7 @@
         "Estado": "Distrito Federal",
         "Región": "Centro-Oeste",
         "Producto": "PSOIL-015",
-        "Volumen [tn]": "3.98",
+        "Volumen [tn]": "3,98",
         "Precio unitario [$/tn]": "250",
         "Monto Total [$]": "995"
     },
@@ -571,9 +571,9 @@
         "Estado": "Santa Catarina",
         "Región": "Sur",
         "Producto": "NAZOE-007",
-        "Volumen [tn]": "3.63",
+        "Volumen [tn]": "3,63",
         "Precio unitario [$/tn]": "170",
-        "Monto Total [$]": "617.1"
+        "Monto Total [$]": "617,1"
     },
     {
         "Nro. Operación": "49",
@@ -595,9 +595,9 @@
         "Estado": "Santa Catarina",
         "Región": "Sur",
         "Producto": "KMAX-021",
-        "Volumen [tn]": "5.12",
+        "Volumen [tn]": "5,12",
         "Precio unitario [$/tn]": "180",
-        "Monto Total [$]": "921.6"
+        "Monto Total [$]": "921,6"
     },
     {
         "Nro. Operación": "51",
@@ -609,7 +609,7 @@
         "Producto": "NAZOE-008",
         "Volumen [tn]": "5",
         "Precio unitario [$/tn]": "270",
-        "Monto Total [$]": "1294.2"
+        "Monto Total [$]": "1294,2"
     },
     {
         "Nro. Operación": "52",
@@ -631,7 +631,7 @@
         "Estado": "Paraná",
         "Región": "Sur",
         "Producto": "PSOIL-016",
-        "Volumen [tn]": "3.94",
+        "Volumen [tn]": "3,94",
         "Precio unitario [$/tn]": "350",
         "Monto Total [$]": "1379"
     },
@@ -643,7 +643,7 @@
         "Estado": "Mato Grosso",
         "Región": "Centro-Oeste",
         "Producto": "PSOIL-015",
-        "Volumen [tn]": "4.3",
+        "Volumen [tn]": "4,3",
         "Precio unitario [$/tn]": "250",
         "Monto Total [$]": "1075"
     },
@@ -655,7 +655,7 @@
         "Estado": "Minas Gerais",
         "Región": "Sudeste",
         "Producto": "PSOIL-015",
-        "Volumen [tn]": "4.12",
+        "Volumen [tn]": "4,12",
         "Precio unitario [$/tn]": "250",
         "Monto Total [$]": "1030"
     },
@@ -703,7 +703,7 @@
         "Estado": "Espírito Santo",
         "Región": "Sudeste",
         "Producto": "PSOIL-015",
-        "Volumen [tn]": "0.56",
+        "Volumen [tn]": "0,56",
         "Precio unitario [$/tn]": "250",
         "Monto Total [$]": "140"
     },
@@ -763,7 +763,7 @@
         "Estado": "Paraná",
         "Región": "Sur",
         "Producto": "NAZOE-009",
-        "Volumen [tn]": "2.05",
+        "Volumen [tn]": "2,05",
         "Precio unitario [$/tn]": "60",
         "Monto Total [$]": "123"
     },
@@ -775,7 +775,7 @@
         "Estado": "Santa Catarina",
         "Región": "Sur",
         "Producto": "NAZOE-009",
-        "Volumen [tn]": "4.7",
+        "Volumen [tn]": "4,7",
         "Precio unitario [$/tn]": "60",
         "Monto Total [$]": "282"
     },
@@ -787,9 +787,9 @@
         "Estado": "Santa Catarina",
         "Región": "Sur",
         "Producto": "KMAX-021",
-        "Volumen [tn]": "2.31",
+        "Volumen [tn]": "2,31",
         "Precio unitario [$/tn]": "180",
-        "Monto Total [$]": "415.8"
+        "Monto Total [$]": "415,8"
     },
     {
         "Nro. Operación": "67",
@@ -799,9 +799,9 @@
         "Estado": "Santa Catarina",
         "Región": "Sur",
         "Producto": "NAZOE-009",
-        "Volumen [tn]": "5.61",
+        "Volumen [tn]": "5,61",
         "Precio unitario [$/tn]": "60",
-        "Monto Total [$]": "336.6"
+        "Monto Total [$]": "336,6"
     },
     {
         "Nro. Operación": "68",
@@ -825,7 +825,7 @@
         "Producto": "NAZOE-009",
         "Volumen [tn]": "1",
         "Precio unitario [$/tn]": "60",
-        "Monto Total [$]": "65.2"
+        "Monto Total [$]": "65,2"
     },
     {
         "Nro. Operación": "70",
@@ -835,7 +835,7 @@
         "Estado": "Santa Catarina",
         "Región": "Sur",
         "Producto": "NAZOE-009",
-        "Volumen [tn]": "3.88",
+        "Volumen [tn]": "3,88",
         "Precio unitario [$/tn]": "60",
         "Monto Total [$]": "233"
     },
@@ -859,7 +859,7 @@
         "Estado": "Mato Grosso del Sur",
         "Región": "Centro-Oeste",
         "Producto": "PSOIL-017",
-        "Volumen [tn]": "0.726666667",
+        "Volumen [tn]": "0,726666667",
         "Precio unitario [$/tn]": "140",
         "Monto Total [$]": "102"
     },
@@ -895,9 +895,9 @@
         "Estado": "Paraná",
         "Región": "Sur",
         "Producto": "KMAX-021",
-        "Volumen [tn]": "6.47",
+        "Volumen [tn]": "6,47",
         "Precio unitario [$/tn]": "180",
-        "Monto Total [$]": "1164.6"
+        "Monto Total [$]": "1164,6"
     },
     {
         "Nro. Operación": "76",
@@ -909,7 +909,7 @@
         "Producto": "KMAX-019",
         "Volumen [tn]": "2",
         "Precio unitario [$/tn]": "270",
-        "Monto Total [$]": "536.4"
+        "Monto Total [$]": "536,4"
     },
     {
         "Nro. Operación": "77",
@@ -919,9 +919,9 @@
         "Estado": "Río Grande del Sur",
         "Región": "Sur",
         "Producto": "KMAX-019",
-        "Volumen [tn]": "1.98",
+        "Volumen [tn]": "1,98",
         "Precio unitario [$/tn]": "270",
-        "Monto Total [$]": "534.6"
+        "Monto Total [$]": "534,6"
     },
     {
         "Nro. Operación": "78",
@@ -931,9 +931,9 @@
         "Estado": "Mato Grosso",
         "Región": "Centro-Oeste",
         "Producto": "NAZOE-009",
-        "Volumen [tn]": "0.78",
+        "Volumen [tn]": "0,78",
         "Precio unitario [$/tn]": "60",
-        "Monto Total [$]": "46.8"
+        "Monto Total [$]": "46,8"
     },
     {
         "Nro. Operación": "79",
@@ -979,9 +979,9 @@
         "Estado": "Distrito Federal",
         "Región": "Centro-Oeste",
         "Producto": "NAZOE-009",
-        "Volumen [tn]": "4.62",
+        "Volumen [tn]": "4,62",
         "Precio unitario [$/tn]": "60",
-        "Monto Total [$]": "277.2"
+        "Monto Total [$]": "277,2"
     },
     {
         "Nro. Operación": "83",
@@ -991,9 +991,9 @@
         "Estado": "Distrito Federal",
         "Región": "Centro-Oeste",
         "Producto": "PSOIL-017",
-        "Volumen [tn]": "4.66",
+        "Volumen [tn]": "4,66",
         "Precio unitario [$/tn]": "140",
-        "Monto Total [$]": "652.4"
+        "Monto Total [$]": "652,4"
     },
     {
         "Nro. Operación": "84",
@@ -1015,9 +1015,9 @@
         "Estado": "Paraná",
         "Región": "Sur",
         "Producto": "PSOIL-015",
-        "Volumen [tn]": "2.95",
+        "Volumen [tn]": "2,95",
         "Precio unitario [$/tn]": "250",
-        "Monto Total [$]": "737.5"
+        "Monto Total [$]": "737,5"
     },
     {
         "Nro. Operación": "86",
@@ -1029,7 +1029,7 @@
         "Producto": "KMAX-021",
         "Volumen [tn]": "2",
         "Precio unitario [$/tn]": "180",
-        "Monto Total [$]": "418.8"
+        "Monto Total [$]": "418,8"
     },
     {
         "Nro. Operación": "87",
@@ -1039,9 +1039,9 @@
         "Estado": "Paraná",
         "Región": "Sur",
         "Producto": "KMAX-020",
-        "Volumen [tn]": "6.76",
+        "Volumen [tn]": "6,76",
         "Precio unitario [$/tn]": "370",
-        "Monto Total [$]": "2501.2"
+        "Monto Total [$]": "2501,2"
     },
     {
         "Nro. Operación": "88",
@@ -1065,7 +1065,7 @@
         "Producto": "KMAX-021",
         "Volumen [tn]": "2",
         "Precio unitario [$/tn]": "180",
-        "Monto Total [$]": "441.6"
+        "Monto Total [$]": "441,6"
     },
     {
         "Nro. Operación": "90",
@@ -1087,7 +1087,7 @@
         "Estado": "Mato Grosso",
         "Región": "Centro-Oeste",
         "Producto": "NAZOE-009",
-        "Volumen [tn]": "0.633333333",
+        "Volumen [tn]": "0,633333333",
         "Precio unitario [$/tn]": "60",
         "Monto Total [$]": "38"
     },
@@ -1101,7 +1101,7 @@
         "Producto": "NAZOE-009",
         "Volumen [tn]": "2",
         "Precio unitario [$/tn]": "60",
-        "Monto Total [$]": "108.4"
+        "Monto Total [$]": "108,4"
     },
     {
         "Nro. Operación": "93",
@@ -1111,9 +1111,9 @@
         "Estado": "Santa Catarina",
         "Región": "Sur",
         "Producto": "NAZOE-009",
-        "Volumen [tn]": "1.28",
+        "Volumen [tn]": "1,28",
         "Precio unitario [$/tn]": "60",
-        "Monto Total [$]": "76.8"
+        "Monto Total [$]": "76,8"
     },
     {
         "Nro. Operación": "94",
@@ -1147,7 +1147,7 @@
         "Estado": "Minas Gerais",
         "Región": "Sudeste",
         "Producto": "PSOIL-017",
-        "Volumen [tn]": "2.34",
+        "Volumen [tn]": "2,34",
         "Precio unitario [$/tn]": "140",
         "Monto Total [$]": "328"
     },
@@ -1159,9 +1159,9 @@
         "Estado": "Río de Janeiro",
         "Región": "Sudeste",
         "Producto": "PSOIL-017",
-        "Volumen [tn]": "4.08",
+        "Volumen [tn]": "4,08",
         "Precio unitario [$/tn]": "140",
-        "Monto Total [$]": "571.2"
+        "Monto Total [$]": "571,2"
     },
     {
         "Nro. Operación": "98",
@@ -1195,9 +1195,9 @@
         "Estado": "São Paulo",
         "Región": "Sudeste",
         "Producto": "PSOIL-017",
-        "Volumen [tn]": "4.22",
+        "Volumen [tn]": "4,22",
         "Precio unitario [$/tn]": "140",
-        "Monto Total [$]": "590.8"
+        "Monto Total [$]": "590,8"
     },
     {
         "Nro. Operación": "101",
@@ -1231,9 +1231,9 @@
         "Estado": "Mato Grosso del Sur",
         "Región": "Centro-Oeste",
         "Producto": "NAZOE-007",
-        "Volumen [tn]": "1.76",
+        "Volumen [tn]": "1,76",
         "Precio unitario [$/tn]": "170",
-        "Monto Total [$]": "299.2"
+        "Monto Total [$]": "299,2"
     },
     {
         "Nro. Operación": "104",
@@ -1255,7 +1255,7 @@
         "Estado": "Santa Catarina",
         "Región": "Sur",
         "Producto": "NAZOE-009",
-        "Volumen [tn]": "2.85",
+        "Volumen [tn]": "2,85",
         "Precio unitario [$/tn]": "60",
         "Monto Total [$]": "171"
     },
@@ -1267,7 +1267,7 @@
         "Estado": "Río Grande del Sur",
         "Región": "Sur",
         "Producto": "KMAX-021",
-        "Volumen [tn]": "5.65",
+        "Volumen [tn]": "5,65",
         "Precio unitario [$/tn]": "180",
         "Monto Total [$]": "1.017"
     },
@@ -1291,7 +1291,7 @@
         "Estado": "Mato Grosso del Sur",
         "Región": "Centro-Oeste",
         "Producto": "PSOIL-016",
-        "Volumen [tn]": "0.846666667",
+        "Volumen [tn]": "0,846666667",
         "Precio unitario [$/tn]": "350",
         "Monto Total [$]": "296"
     },
@@ -1303,9 +1303,9 @@
         "Estado": "São Paulo",
         "Región": "Sudeste",
         "Producto": "NAZOE-008",
-        "Volumen [tn]": "0.546666667",
+        "Volumen [tn]": "0,546666667",
         "Precio unitario [$/tn]": "270",
-        "Monto Total [$]": "147.6"
+        "Monto Total [$]": "147,6"
     },
     {
         "Nro. Operación": "110",
@@ -1317,7 +1317,7 @@
         "Producto": "KMAX-021",
         "Volumen [tn]": "2",
         "Precio unitario [$/tn]": "180",
-        "Monto Total [$]": "339.6"
+        "Monto Total [$]": "339,6"
     },
     {
         "Nro. Operación": "111",
@@ -1327,7 +1327,7 @@
         "Estado": "Río Grande del Sur",
         "Región": "Sur",
         "Producto": "PSOIL-017",
-        "Volumen [tn]": "5.38",
+        "Volumen [tn]": "5,38",
         "Precio unitario [$/tn]": "140",
         "Monto Total [$]": "753"
     },
@@ -1339,7 +1339,7 @@
         "Estado": "Paraná",
         "Región": "Sur",
         "Producto": "KMAX-021",
-        "Volumen [tn]": "1.15",
+        "Volumen [tn]": "1,15",
         "Precio unitario [$/tn]": "180",
         "Monto Total [$]": "207"
     },
@@ -1363,7 +1363,7 @@
         "Estado": "Paraná",
         "Región": "Sur",
         "Producto": "NAZOE-009",
-        "Volumen [tn]": "2.25",
+        "Volumen [tn]": "2,25",
         "Precio unitario [$/tn]": "60",
         "Monto Total [$]": "135"
     },
@@ -1375,7 +1375,7 @@
         "Estado": "Mato Grosso del Sur",
         "Región": "Centro-Oeste",
         "Producto": "NAZOE-009",
-        "Volumen [tn]": "0.76",
+        "Volumen [tn]": "0,76",
         "Precio unitario [$/tn]": "60",
         "Monto Total [$]": "46"
     },
@@ -1387,9 +1387,9 @@
         "Estado": "Distrito Federal",
         "Región": "Centro-Oeste",
         "Producto": "NAZOE-009",
-        "Volumen [tn]": "0.426666667",
+        "Volumen [tn]": "0,426666667",
         "Precio unitario [$/tn]": "60",
-        "Monto Total [$]": "25.6"
+        "Monto Total [$]": "25,6"
     },
     {
         "Nro. Operación": "117",
@@ -1399,7 +1399,7 @@
         "Estado": "Santa Catarina",
         "Región": "Sur",
         "Producto": "PSOIL-015",
-        "Volumen [tn]": "2.32",
+        "Volumen [tn]": "2,32",
         "Precio unitario [$/tn]": "250",
         "Monto Total [$]": "580"
     },
@@ -1413,7 +1413,7 @@
         "Producto": "NAZOE-008",
         "Volumen [tn]": "4",
         "Precio unitario [$/tn]": "270",
-        "Monto Total [$]": "959.4"
+        "Monto Total [$]": "959,4"
     },
     {
         "Nro. Operación": "119",
@@ -1435,9 +1435,9 @@
         "Estado": "Mato Grosso del Sur",
         "Región": "Centro-Oeste",
         "Producto": "KMAX-019",
-        "Volumen [tn]": "0.52",
+        "Volumen [tn]": "0,52",
         "Precio unitario [$/tn]": "270",
-        "Monto Total [$]": "140.4"
+        "Monto Total [$]": "140,4"
     },
     {
         "Nro. Operación": "121",
@@ -1483,7 +1483,7 @@
         "Estado": "Santa Catarina",
         "Región": "Sur",
         "Producto": "NAZOE-009",
-        "Volumen [tn]": "1.04",
+        "Volumen [tn]": "1,04",
         "Precio unitario [$/tn]": "60",
         "Monto Total [$]": "62"
     },
@@ -1495,7 +1495,7 @@
         "Estado": "Goiás",
         "Región": "Centro-Oeste",
         "Producto": "PSOIL-015",
-        "Volumen [tn]": "0.613333333",
+        "Volumen [tn]": "0,613333333",
         "Precio unitario [$/tn]": "250",
         "Monto Total [$]": "153"
     },
@@ -1533,7 +1533,7 @@
         "Producto": "KMAX-021",
         "Volumen [tn]": "2",
         "Precio unitario [$/tn]": "180",
-        "Monto Total [$]": "422.4"
+        "Monto Total [$]": "422,4"
     },
     {
         "Nro. Operación": "129",
@@ -1543,9 +1543,9 @@
         "Estado": "Bahía",
         "Región": "Nordeste",
         "Producto": "PSOIL-015",
-        "Volumen [tn]": "4.21",
+        "Volumen [tn]": "4,21",
         "Precio unitario [$/tn]": "250",
-        "Monto Total [$]": "1052.5"
+        "Monto Total [$]": "1052,5"
     },
     {
         "Nro. Operación": "130",
@@ -1555,7 +1555,7 @@
         "Estado": "Santa Catarina",
         "Región": "Sur",
         "Producto": "KMAX-021",
-        "Volumen [tn]": "6.05",
+        "Volumen [tn]": "6,05",
         "Precio unitario [$/tn]": "180",
         "Monto Total [$]": "1089"
     },
@@ -1567,9 +1567,9 @@
         "Estado": "São Paulo",
         "Región": "Sudeste",
         "Producto": "PSOIL-017",
-        "Volumen [tn]": "4.04",
+        "Volumen [tn]": "4,04",
         "Precio unitario [$/tn]": "140",
-        "Monto Total [$]": "565.6"
+        "Monto Total [$]": "565,6"
     },
     {
         "Nro. Operación": "132",
@@ -1591,7 +1591,7 @@
         "Estado": "Río Grande del Sur",
         "Región": "Sur",
         "Producto": "NAZOE-007",
-        "Volumen [tn]": "4.01",
+        "Volumen [tn]": "4,01",
         "Precio unitario [$/tn]": "170",
         "Monto Total [$]": "682"
     },
@@ -1603,9 +1603,9 @@
         "Estado": "Paraná",
         "Región": "Sur",
         "Producto": "NAZOE-009",
-        "Volumen [tn]": "3.43",
+        "Volumen [tn]": "3,43",
         "Precio unitario [$/tn]": "60",
-        "Monto Total [$]": "205.8"
+        "Monto Total [$]": "205,8"
     },
     {
         "Nro. Operación": "135",
@@ -1615,9 +1615,9 @@
         "Estado": "Mato Grosso",
         "Región": "Centro-Oeste",
         "Producto": "PSOIL-017",
-        "Volumen [tn]": "4.78",
+        "Volumen [tn]": "4,78",
         "Precio unitario [$/tn]": "140",
-        "Monto Total [$]": "669.2"
+        "Monto Total [$]": "669,2"
     },
     {
         "Nro. Operación": "136",
@@ -1629,7 +1629,7 @@
         "Producto": "KMAX-021",
         "Volumen [tn]": "3",
         "Precio unitario [$/tn]": "180",
-        "Monto Total [$]": "595.2"
+        "Monto Total [$]": "595,2"
     },
     {
         "Nro. Operación": "137",
@@ -1639,9 +1639,9 @@
         "Estado": "Bahía",
         "Región": "Nordeste",
         "Producto": "KMAX-020",
-        "Volumen [tn]": "0.89",
+        "Volumen [tn]": "0,89",
         "Precio unitario [$/tn]": "370",
-        "Monto Total [$]": "329.3"
+        "Monto Total [$]": "329,3"
     },
     {
         "Nro. Operación": "138",
@@ -1651,7 +1651,7 @@
         "Estado": "Distrito Federal",
         "Región": "Centro-Oeste",
         "Producto": "KMAX-021",
-        "Volumen [tn]": "0.52",
+        "Volumen [tn]": "0,52",
         "Precio unitario [$/tn]": "180",
         "Monto Total [$]": "94"
     },
@@ -1663,7 +1663,7 @@
         "Estado": "Mato Grosso",
         "Región": "Centro-Oeste",
         "Producto": "PSOIL-017",
-        "Volumen [tn]": "4.36",
+        "Volumen [tn]": "4,36",
         "Precio unitario [$/tn]": "140",
         "Monto Total [$]": "610"
     },
@@ -1711,9 +1711,9 @@
         "Estado": "Santa Catarina",
         "Región": "Sur",
         "Producto": "KMAX-019",
-        "Volumen [tn]": "2.37",
+        "Volumen [tn]": "2,37",
         "Precio unitario [$/tn]": "270",
-        "Monto Total [$]": "639.9"
+        "Monto Total [$]": "639,9"
     },
     {
         "Nro. Operación": "144",
@@ -1737,7 +1737,7 @@
         "Producto": "KMAX-021",
         "Volumen [tn]": "2",
         "Precio unitario [$/tn]": "180",
-        "Monto Total [$]": "342.6"
+        "Monto Total [$]": "342,6"
     },
     {
         "Nro. Operación": "146",
@@ -1747,7 +1747,7 @@
         "Estado": "São Paulo",
         "Región": "Sudeste",
         "Producto": "KMAX-021",
-        "Volumen [tn]": "1.04",
+        "Volumen [tn]": "1,04",
         "Precio unitario [$/tn]": "180",
         "Monto Total [$]": "187"
     },
@@ -1759,9 +1759,9 @@
         "Estado": "Mato Grosso del Sur",
         "Región": "Centro-Oeste",
         "Producto": "NAZOE-008",
-        "Volumen [tn]": "2.35",
+        "Volumen [tn]": "2,35",
         "Precio unitario [$/tn]": "270",
-        "Monto Total [$]": "634.5"
+        "Monto Total [$]": "634,5"
     },
     {
         "Nro. Operación": "148",
@@ -1821,7 +1821,7 @@
         "Producto": "NAZOE-007",
         "Volumen [tn]": "2",
         "Precio unitario [$/tn]": "170",
-        "Monto Total [$]": "336.6"
+        "Monto Total [$]": "336,6"
     },
     {
         "Nro. Operación": "153",
@@ -1831,9 +1831,9 @@
         "Estado": "Río Grande del Sur",
         "Región": "Sur",
         "Producto": "KMAX-021",
-        "Volumen [tn]": "3.74",
+        "Volumen [tn]": "3,74",
         "Precio unitario [$/tn]": "180",
-        "Monto Total [$]": "673.2"
+        "Monto Total [$]": "673,2"
     },
     {
         "Nro. Operación": "154",
@@ -1843,7 +1843,7 @@
         "Estado": "Minas Gerais",
         "Región": "Sudeste",
         "Producto": "NAZOE-007",
-        "Volumen [tn]": "0.243333333",
+        "Volumen [tn]": "0,243333333",
         "Precio unitario [$/tn]": "170",
         "Monto Total [$]": "41"
     },
@@ -1855,7 +1855,7 @@
         "Estado": "Mato Grosso",
         "Región": "Centro-Oeste",
         "Producto": "NAZOE-009",
-        "Volumen [tn]": "0.65",
+        "Volumen [tn]": "0,65",
         "Precio unitario [$/tn]": "60",
         "Monto Total [$]": "39"
     },
@@ -1867,7 +1867,7 @@
         "Estado": "Santa Catarina",
         "Región": "Sur",
         "Producto": "NAZOE-009",
-        "Volumen [tn]": "3.7",
+        "Volumen [tn]": "3,7",
         "Precio unitario [$/tn]": "60",
         "Monto Total [$]": "222"
     },
@@ -1879,9 +1879,9 @@
         "Estado": "São Paulo",
         "Región": "Sudeste",
         "Producto": "KMAX-021",
-        "Volumen [tn]": "0.303333333",
+        "Volumen [tn]": "0,303333333",
         "Precio unitario [$/tn]": "180",
-        "Monto Total [$]": "54.6"
+        "Monto Total [$]": "54,6"
     },
     {
         "Nro. Operación": "158",
@@ -1893,7 +1893,7 @@
         "Producto": "NAZOE-007",
         "Volumen [tn]": "3",
         "Precio unitario [$/tn]": "270",
-        "Monto Total [$]": "743.85"
+        "Monto Total [$]": "743,85"
     },
     {
         "Nro. Operación": "159",
@@ -1905,7 +1905,7 @@
         "Producto": "PSOIL-017",
         "Volumen [tn]": "1",
         "Precio unitario [$/tn]": "140",
-        "Monto Total [$]": "167.3"
+        "Monto Total [$]": "167,3"
     },
     {
         "Nro. Operación": "160",
@@ -1915,9 +1915,9 @@
         "Estado": "Distrito Federal",
         "Región": "Centro-Oeste",
         "Producto": "NAZOE-008",
-        "Volumen [tn]": "1.26",
+        "Volumen [tn]": "1,26",
         "Precio unitario [$/tn]": "270",
-        "Monto Total [$]": "340.2"
+        "Monto Total [$]": "340,2"
     },
     {
         "Nro. Operación": "161",
@@ -1927,7 +1927,7 @@
         "Estado": "Río Grande del Sur",
         "Región": "Sur",
         "Producto": "NAZOE-007",
-        "Volumen [tn]": "0.59",
+        "Volumen [tn]": "0,59",
         "Precio unitario [$/tn]": "270",
         "Monto Total [$]": "159"
     },
@@ -1939,7 +1939,7 @@
         "Estado": "Distrito Federal",
         "Región": "Centro-Oeste",
         "Producto": "KMAX-020",
-        "Volumen [tn]": "1.11",
+        "Volumen [tn]": "1,11",
         "Precio unitario [$/tn]": "370",
         "Monto Total [$]": "411"
     },
@@ -1951,9 +1951,9 @@
         "Estado": "Santa Catarina",
         "Región": "Sur",
         "Producto": "KMAX-019",
-        "Volumen [tn]": "0.865",
+        "Volumen [tn]": "0,865",
         "Precio unitario [$/tn]": "270",
-        "Monto Total [$]": "233.55"
+        "Monto Total [$]": "233,55"
     },
     {
         "Nro. Operación": "164",
@@ -1963,9 +1963,9 @@
         "Estado": "Paraná",
         "Región": "Sur",
         "Producto": "NAZOE-007",
-        "Volumen [tn]": "1.34",
+        "Volumen [tn]": "1,34",
         "Precio unitario [$/tn]": "170",
-        "Monto Total [$]": "227.8"
+        "Monto Total [$]": "227,8"
     },
     {
         "Nro. Operación": "165",
@@ -2001,7 +2001,7 @@
         "Producto": "NAZOE-009",
         "Volumen [tn]": "1",
         "Precio unitario [$/tn]": "60",
-        "Monto Total [$]": "71.2"
+        "Monto Total [$]": "71,2"
     },
     {
         "Nro. Operación": "168",
@@ -2013,7 +2013,7 @@
         "Producto": "KMAX-019",
         "Volumen [tn]": "1",
         "Precio unitario [$/tn]": "270",
-        "Monto Total [$]": "282.15"
+        "Monto Total [$]": "282,15"
     },
     {
         "Nro. Operación": "169",
@@ -2023,7 +2023,7 @@
         "Estado": "Minas Gerais",
         "Región": "Sudeste",
         "Producto": "NAZOE-007",
-        "Volumen [tn]": "0.383333333",
+        "Volumen [tn]": "0,383333333",
         "Precio unitario [$/tn]": "170",
         "Monto Total [$]": "65"
     },
@@ -2047,9 +2047,9 @@
         "Estado": "Espírito Santo",
         "Región": "Sudeste",
         "Producto": "KMAX-021",
-        "Volumen [tn]": "2.31",
+        "Volumen [tn]": "2,31",
         "Precio unitario [$/tn]": "180",
-        "Monto Total [$]": "415.8"
+        "Monto Total [$]": "415,8"
     },
     {
         "Nro. Operación": "172",
@@ -2107,9 +2107,9 @@
         "Estado": "Distrito Federal",
         "Región": "Centro-Oeste",
         "Producto": "NAZOE-009",
-        "Volumen [tn]": "1.07",
+        "Volumen [tn]": "1,07",
         "Precio unitario [$/tn]": "60",
-        "Monto Total [$]": "64.2"
+        "Monto Total [$]": "64,2"
     },
     {
         "Nro. Operación": "177",
@@ -2119,7 +2119,7 @@
         "Estado": "Río de Janeiro",
         "Región": "Sudeste",
         "Producto": "NAZOE-008",
-        "Volumen [tn]": "0.2",
+        "Volumen [tn]": "0,2",
         "Precio unitario [$/tn]": "270",
         "Monto Total [$]": "54"
     },
@@ -2133,7 +2133,7 @@
         "Producto": "KMAX-019",
         "Volumen [tn]": "1",
         "Precio unitario [$/tn]": "270",
-        "Monto Total [$]": "389.7"
+        "Monto Total [$]": "389,7"
     },
     {
         "Nro. Operación": "179",
@@ -2145,7 +2145,7 @@
         "Producto": "KMAX-019",
         "Volumen [tn]": "1",
         "Precio unitario [$/tn]": "270",
-        "Monto Total [$]": "293.4"
+        "Monto Total [$]": "293,4"
     },
     {
         "Nro. Operación": "180",
@@ -2155,9 +2155,9 @@
         "Estado": "Paraná",
         "Región": "Sur",
         "Producto": "KMAX-019",
-        "Volumen [tn]": "3.62",
+        "Volumen [tn]": "3,62",
         "Precio unitario [$/tn]": "270",
-        "Monto Total [$]": "977.4"
+        "Monto Total [$]": "977,4"
     },
     {
         "Nro. Operación": "181",
@@ -2167,7 +2167,7 @@
         "Estado": "Santa Catarina",
         "Región": "Sur",
         "Producto": "KMAX-019",
-        "Volumen [tn]": "0.84",
+        "Volumen [tn]": "0,84",
         "Precio unitario [$/tn]": "270",
         "Monto Total [$]": "227"
     },
@@ -2179,7 +2179,7 @@
         "Estado": "Minas Gerais",
         "Región": "Sudeste",
         "Producto": "NAZOE-009",
-        "Volumen [tn]": "0.69",
+        "Volumen [tn]": "0,69",
         "Precio unitario [$/tn]": "60",
         "Monto Total [$]": "41"
     },
@@ -2205,7 +2205,7 @@
         "Producto": "KMAX-019",
         "Volumen [tn]": "1",
         "Precio unitario [$/tn]": "270",
-        "Monto Total [$]": "355.5"
+        "Monto Total [$]": "355,5"
     },
     {
         "Nro. Operación": "185",
@@ -2215,9 +2215,9 @@
         "Estado": "Río Grande del Sur",
         "Región": "Sur",
         "Producto": "NAZOE-007",
-        "Volumen [tn]": "3.48",
+        "Volumen [tn]": "3,48",
         "Precio unitario [$/tn]": "170",
-        "Monto Total [$]": "591.6"
+        "Monto Total [$]": "591,6"
     },
     {
         "Nro. Operación": "186",
@@ -2239,9 +2239,9 @@
         "Estado": "Mato Grosso",
         "Región": "Centro-Oeste",
         "Producto": "KMAX-021",
-        "Volumen [tn]": "0.68",
+        "Volumen [tn]": "0,68",
         "Precio unitario [$/tn]": "180",
-        "Monto Total [$]": "122.4"
+        "Monto Total [$]": "122,4"
     },
     {
         "Nro. Operación": "188",
@@ -2263,9 +2263,9 @@
         "Estado": "Espírito Santo",
         "Región": "Sudeste",
         "Producto": "NAZOE-009",
-        "Volumen [tn]": "0.51",
+        "Volumen [tn]": "0,51",
         "Precio unitario [$/tn]": "60",
-        "Monto Total [$]": "30.6"
+        "Monto Total [$]": "30,6"
     },
     {
         "Nro. Operación": "190",
@@ -2277,7 +2277,7 @@
         "Producto": "KMAX-021",
         "Volumen [tn]": "2",
         "Precio unitario [$/tn]": "180",
-        "Monto Total [$]": "270.9"
+        "Monto Total [$]": "270,9"
     },
     {
         "Nro. Operación": "191",
@@ -2287,7 +2287,7 @@
         "Estado": "Minas Gerais",
         "Región": "Sudeste",
         "Producto": "KMAX-021",
-        "Volumen [tn]": "0.226666667",
+        "Volumen [tn]": "0,226666667",
         "Precio unitario [$/tn]": "180",
         "Monto Total [$]": "41"
     },
@@ -2299,9 +2299,9 @@
         "Estado": "Santa Catarina",
         "Región": "Sur",
         "Producto": "KMAX-021",
-        "Volumen [tn]": "3.11",
+        "Volumen [tn]": "3,11",
         "Precio unitario [$/tn]": "180",
-        "Monto Total [$]": "559.8"
+        "Monto Total [$]": "559,8"
     },
     {
         "Nro. Operación": "193",
@@ -2311,7 +2311,7 @@
         "Estado": "Mato Grosso del Sur",
         "Región": "Centro-Oeste",
         "Producto": "NAZOE-009",
-        "Volumen [tn]": "0.81",
+        "Volumen [tn]": "0,81",
         "Precio unitario [$/tn]": "60",
         "Monto Total [$]": "49"
     },
@@ -2323,9 +2323,9 @@
         "Estado": "Minas Gerais",
         "Región": "Sudeste",
         "Producto": "NAZOE-009",
-        "Volumen [tn]": "2.27",
+        "Volumen [tn]": "2,27",
         "Precio unitario [$/tn]": "60",
-        "Monto Total [$]": "136.2"
+        "Monto Total [$]": "136,2"
     },
     {
         "Nro. Operación": "195",
@@ -2335,9 +2335,9 @@
         "Estado": "Distrito Federal",
         "Región": "Centro-Oeste",
         "Producto": "KMAX-021",
-        "Volumen [tn]": "1.82",
+        "Volumen [tn]": "1,82",
         "Precio unitario [$/tn]": "180",
-        "Monto Total [$]": "327.6"
+        "Monto Total [$]": "327,6"
     },
     {
         "Nro. Operación": "196",
@@ -2349,7 +2349,7 @@
         "Producto": "KMAX-019",
         "Volumen [tn]": "1",
         "Precio unitario [$/tn]": "270",
-        "Monto Total [$]": "317.25"
+        "Monto Total [$]": "317,25"
     },
     {
         "Nro. Operación": "197",
@@ -2359,7 +2359,7 @@
         "Estado": "Santa Catarina",
         "Región": "Sur",
         "Producto": "NAZOE-009",
-        "Volumen [tn]": "2.7",
+        "Volumen [tn]": "2,7",
         "Precio unitario [$/tn]": "60",
         "Monto Total [$]": "162"
     },
@@ -2373,7 +2373,7 @@
         "Producto": "KMAX-021",
         "Volumen [tn]": "2",
         "Precio unitario [$/tn]": "180",
-        "Monto Total [$]": "339.6"
+        "Monto Total [$]": "339,6"
     },
     {
         "Nro. Operación": "199",
@@ -2383,7 +2383,7 @@
         "Estado": "Paraná",
         "Región": "Sur",
         "Producto": "KMAX-021",
-        "Volumen [tn]": "0.85",
+        "Volumen [tn]": "0,85",
         "Precio unitario [$/tn]": "180",
         "Monto Total [$]": "153"
     },
@@ -2407,9 +2407,9 @@
         "Estado": "São Paulo",
         "Región": "Sudeste",
         "Producto": "PSOIL-015",
-        "Volumen [tn]": "2.27",
+        "Volumen [tn]": "2,27",
         "Precio unitario [$/tn]": "250",
-        "Monto Total [$]": "567.5"
+        "Monto Total [$]": "567,5"
     },
     {
         "Nro. Operación": "202",
@@ -2421,7 +2421,7 @@
         "Producto": "KMAX-021",
         "Volumen [tn]": "4",
         "Precio unitario [$/tn]": "180",
-        "Monto Total [$]": "638.1"
+        "Monto Total [$]": "638,1"
     },
     {
         "Nro. Operación": "203",
@@ -2431,9 +2431,9 @@
         "Estado": "Mato Grosso",
         "Región": "Centro-Oeste",
         "Producto": "NAZOE-009",
-        "Volumen [tn]": "0.903333333",
+        "Volumen [tn]": "0,903333333",
         "Precio unitario [$/tn]": "60",
-        "Monto Total [$]": "54.2"
+        "Monto Total [$]": "54,2"
     },
     {
         "Nro. Operación": "204",
@@ -2443,9 +2443,9 @@
         "Estado": "Distrito Federal",
         "Región": "Centro-Oeste",
         "Producto": "NAZOE-009",
-        "Volumen [tn]": "0.726666667",
+        "Volumen [tn]": "0,726666667",
         "Precio unitario [$/tn]": "60",
-        "Monto Total [$]": "43.6"
+        "Monto Total [$]": "43,6"
     },
     {
         "Nro. Operación": "205",
@@ -2493,7 +2493,7 @@
         "Producto": "NAZOE-009",
         "Volumen [tn]": "2",
         "Precio unitario [$/tn]": "60",
-        "Monto Total [$]": "99.8"
+        "Monto Total [$]": "99,8"
     },
     {
         "Nro. Operación": "209",
@@ -2503,9 +2503,9 @@
         "Estado": "Santa Catarina",
         "Región": "Sur",
         "Producto": "NAZOE-009",
-        "Volumen [tn]": "0.625",
+        "Volumen [tn]": "0,625",
         "Precio unitario [$/tn]": "60",
-        "Monto Total [$]": "37.5"
+        "Monto Total [$]": "37,5"
     },
     {
         "Nro. Operación": "210",
@@ -2527,7 +2527,7 @@
         "Estado": "Mato Grosso",
         "Región": "Centro-Oeste",
         "Producto": "PSOIL-015",
-        "Volumen [tn]": "0.606666667",
+        "Volumen [tn]": "0,606666667",
         "Precio unitario [$/tn]": "250",
         "Monto Total [$]": "152"
     },
@@ -2541,7 +2541,7 @@
         "Producto": "PSOIL-015",
         "Volumen [tn]": "2",
         "Precio unitario [$/tn]": "250",
-        "Monto Total [$]": "411.25"
+        "Monto Total [$]": "411,25"
     },
     {
         "Nro. Operación": "213",
@@ -2551,9 +2551,9 @@
         "Estado": "Mato Grosso",
         "Región": "Centro-Oeste",
         "Producto": "KMAX-019",
-        "Volumen [tn]": "0.24",
+        "Volumen [tn]": "0,24",
         "Precio unitario [$/tn]": "270",
-        "Monto Total [$]": "64.8"
+        "Monto Total [$]": "64,8"
     },
     {
         "Nro. Operación": "214",
@@ -2587,7 +2587,7 @@
         "Estado": "Mato Grosso del Sur",
         "Región": "Centro-Oeste",
         "Producto": "PSOIL-017",
-        "Volumen [tn]": "0.426666667",
+        "Volumen [tn]": "0,426666667",
         "Precio unitario [$/tn]": "140",
         "Monto Total [$]": "60"
     },
@@ -2611,7 +2611,7 @@
         "Estado": "Minas Gerais",
         "Región": "Sudeste",
         "Producto": "NAZOE-007",
-        "Volumen [tn]": "0.356666667",
+        "Volumen [tn]": "0,356666667",
         "Precio unitario [$/tn]": "170",
         "Monto Total [$]": "61"
     },
@@ -2625,7 +2625,7 @@
         "Producto": "PSOIL-015",
         "Volumen [tn]": "2",
         "Precio unitario [$/tn]": "250",
-        "Monto Total [$]": "623.75"
+        "Monto Total [$]": "623,75"
     },
     {
         "Nro. Operación": "220",
@@ -2637,7 +2637,7 @@
         "Producto": "KMAX-021",
         "Volumen [tn]": "1",
         "Precio unitario [$/tn]": "180",
-        "Monto Total [$]": "211.5"
+        "Monto Total [$]": "211,5"
     },
     {
         "Nro. Operación": "221",
@@ -2647,9 +2647,9 @@
         "Estado": "Espírito Santo",
         "Región": "Sudeste",
         "Producto": "NAZOE-007",
-        "Volumen [tn]": "0.32",
+        "Volumen [tn]": "0,32",
         "Precio unitario [$/tn]": "170",
-        "Monto Total [$]": "54.4"
+        "Monto Total [$]": "54,4"
     },
     {
         "Nro. Operación": "222",
@@ -2659,7 +2659,7 @@
         "Estado": "Mato Grosso",
         "Región": "Centro-Oeste",
         "Producto": "NAZOE-008",
-        "Volumen [tn]": "1.36",
+        "Volumen [tn]": "1,36",
         "Precio unitario [$/tn]": "270",
         "Monto Total [$]": "367"
     },
@@ -2719,9 +2719,9 @@
         "Estado": "Santa Catarina",
         "Región": "Sur",
         "Producto": "KMAX-019",
-        "Volumen [tn]": "0.86",
+        "Volumen [tn]": "0,86",
         "Precio unitario [$/tn]": "270",
-        "Monto Total [$]": "232.2"
+        "Monto Total [$]": "232,2"
     },
     {
         "Nro. Operación": "228",
@@ -2757,7 +2757,7 @@
         "Producto": "NAZOE-008",
         "Volumen [tn]": "2",
         "Precio unitario [$/tn]": "270",
-        "Monto Total [$]": "576.9"
+        "Monto Total [$]": "576,9"
     },
     {
         "Nro. Operación": "231",
@@ -2779,7 +2779,7 @@
         "Estado": "Río Grande del Sur",
         "Región": "Sur",
         "Producto": "PSOIL-015",
-        "Volumen [tn]": "0.34",
+        "Volumen [tn]": "0,34",
         "Precio unitario [$/tn]": "250",
         "Monto Total [$]": "85"
     },
@@ -2803,7 +2803,7 @@
         "Estado": "Minas Gerais",
         "Región": "Sudeste",
         "Producto": "PSOIL-015",
-        "Volumen [tn]": "2.02",
+        "Volumen [tn]": "2,02",
         "Precio unitario [$/tn]": "250",
         "Monto Total [$]": "505"
     },
@@ -2829,7 +2829,7 @@
         "Producto": "PSOIL-016",
         "Volumen [tn]": "2",
         "Precio unitario [$/tn]": "350",
-        "Monto Total [$]": "736.75"
+        "Monto Total [$]": "736,75"
     },
     {
         "Nro. Operación": "237",
@@ -2841,7 +2841,7 @@
         "Producto": "NAZOE-009",
         "Volumen [tn]": "2",
         "Precio unitario [$/tn]": "60",
-        "Monto Total [$]": "131.2"
+        "Monto Total [$]": "131,2"
     },
     {
         "Nro. Operación": "238",
@@ -2851,7 +2851,7 @@
         "Estado": "Santa Catarina",
         "Región": "Sur",
         "Producto": "PSOIL-017",
-        "Volumen [tn]": "0.77",
+        "Volumen [tn]": "0,77",
         "Precio unitario [$/tn]": "140",
         "Monto Total [$]": "108"
     },
@@ -2863,7 +2863,7 @@
         "Estado": "Mato Grosso",
         "Región": "Centro-Oeste",
         "Producto": "PSOIL-015",
-        "Volumen [tn]": "0.343333333",
+        "Volumen [tn]": "0,343333333",
         "Precio unitario [$/tn]": "250",
         "Monto Total [$]": "86"
     },
@@ -2875,9 +2875,9 @@
         "Estado": "Mato Grosso del Sur",
         "Región": "Centro-Oeste",
         "Producto": "NAZOE-009",
-        "Volumen [tn]": "0.736666667",
+        "Volumen [tn]": "0,736666667",
         "Precio unitario [$/tn]": "60",
-        "Monto Total [$]": "44.2"
+        "Monto Total [$]": "44,2"
     },
     {
         "Nro. Operación": "241",
@@ -2887,9 +2887,9 @@
         "Estado": "Distrito Federal",
         "Región": "Centro-Oeste",
         "Producto": "PSOIL-015",
-        "Volumen [tn]": "1.19",
+        "Volumen [tn]": "1,19",
         "Precio unitario [$/tn]": "250",
-        "Monto Total [$]": "297.5"
+        "Monto Total [$]": "297,5"
     },
     {
         "Nro. Operación": "242",
@@ -2899,7 +2899,7 @@
         "Estado": "Distrito Federal",
         "Región": "Centro-Oeste",
         "Producto": "KMAX-020",
-        "Volumen [tn]": "1.79",
+        "Volumen [tn]": "1,79",
         "Precio unitario [$/tn]": "370",
         "Monto Total [$]": "662"
     },
@@ -2923,9 +2923,9 @@
         "Estado": "Río Grande del Sur",
         "Región": "Sur",
         "Producto": "NAZOE-009",
-        "Volumen [tn]": "0.295",
+        "Volumen [tn]": "0,295",
         "Precio unitario [$/tn]": "60",
-        "Monto Total [$]": "17.7"
+        "Monto Total [$]": "17,7"
     },
     {
         "Nro. Operación": "245",
@@ -2935,7 +2935,7 @@
         "Estado": "Minas Gerais",
         "Región": "Sudeste",
         "Producto": "PSOIL-017",
-        "Volumen [tn]": "0.636666667",
+        "Volumen [tn]": "0,636666667",
         "Precio unitario [$/tn]": "140",
         "Monto Total [$]": "89"
     },
@@ -2947,7 +2947,7 @@
         "Estado": "Mato Grosso",
         "Región": "Centro-Oeste",
         "Producto": "KMAX-020",
-        "Volumen [tn]": "0.73",
+        "Volumen [tn]": "0,73",
         "Precio unitario [$/tn]": "370",
         "Monto Total [$]": "270"
     },
@@ -2973,7 +2973,7 @@
         "Producto": "KMAX-021",
         "Volumen [tn]": "2",
         "Precio unitario [$/tn]": "180",
-        "Monto Total [$]": "294.6"
+        "Monto Total [$]": "294,6"
     },
     {
         "Nro. Operación": "249",
@@ -3007,9 +3007,9 @@
         "Estado": "Bahía",
         "Región": "Nordeste",
         "Producto": "NAZOE-007",
-        "Volumen [tn]": "0.31",
+        "Volumen [tn]": "0,31",
         "Precio unitario [$/tn]": "170",
-        "Monto Total [$]": "52.7"
+        "Monto Total [$]": "52,7"
     },
     {
         "Nro. Operación": "252",
@@ -3031,7 +3031,7 @@
         "Estado": "São Paulo",
         "Región": "Sudeste",
         "Producto": "KMAX-021",
-        "Volumen [tn]": "2.25",
+        "Volumen [tn]": "2,25",
         "Precio unitario [$/tn]": "180",
         "Monto Total [$]": "405"
     },
@@ -3043,9 +3043,9 @@
         "Estado": "Santa Catarina",
         "Región": "Sur",
         "Producto": "NAZOE-009",
-        "Volumen [tn]": "2.43",
+        "Volumen [tn]": "2,43",
         "Precio unitario [$/tn]": "60",
-        "Monto Total [$]": "145.8"
+        "Monto Total [$]": "145,8"
     },
     {
         "Nro. Operación": "255",
@@ -3055,7 +3055,7 @@
         "Estado": "São Paulo",
         "Región": "Sudeste",
         "Producto": "PSOIL-016",
-        "Volumen [tn]": "0.446666667",
+        "Volumen [tn]": "0,446666667",
         "Precio unitario [$/tn]": "350",
         "Monto Total [$]": "156"
     },
@@ -3067,7 +3067,7 @@
         "Estado": "Mato Grosso",
         "Región": "Centro-Oeste",
         "Producto": "NAZOE-009",
-        "Volumen [tn]": "0.19",
+        "Volumen [tn]": "0,19",
         "Precio unitario [$/tn]": "60",
         "Monto Total [$]": "11"
     },
@@ -3081,7 +3081,7 @@
         "Producto": "NAZOE-009",
         "Volumen [tn]": "2",
         "Precio unitario [$/tn]": "60",
-        "Monto Total [$]": "105.2"
+        "Monto Total [$]": "105,2"
     },
     {
         "Nro. Operación": "258",
@@ -3091,9 +3091,9 @@
         "Estado": "Río Grande del Sur",
         "Región": "Sur",
         "Producto": "NAZOE-009",
-        "Volumen [tn]": "0.995",
+        "Volumen [tn]": "0,995",
         "Precio unitario [$/tn]": "60",
-        "Monto Total [$]": "59.7"
+        "Monto Total [$]": "59,7"
     },
     {
         "Nro. Operación": "259",
@@ -3103,7 +3103,7 @@
         "Estado": "Mato Grosso del Sur",
         "Región": "Centro-Oeste",
         "Producto": "NAZOE-009",
-        "Volumen [tn]": "0.75",
+        "Volumen [tn]": "0,75",
         "Precio unitario [$/tn]": "60",
         "Monto Total [$]": "45"
     },
@@ -3129,7 +3129,7 @@
         "Producto": "NAZOE-009",
         "Volumen [tn]": "2",
         "Precio unitario [$/tn]": "60",
-        "Monto Total [$]": "146.8"
+        "Monto Total [$]": "146,8"
     },
     {
         "Nro. Operación": "262",
@@ -3139,7 +3139,7 @@
         "Estado": "Mato Grosso",
         "Región": "Centro-Oeste",
         "Producto": "KMAX-021",
-        "Volumen [tn]": "0.7",
+        "Volumen [tn]": "0,7",
         "Precio unitario [$/tn]": "180",
         "Monto Total [$]": "126"
     },
@@ -3163,7 +3163,7 @@
         "Estado": "Distrito Federal",
         "Región": "Centro-Oeste",
         "Producto": "NAZOE-009",
-        "Volumen [tn]": "1.3",
+        "Volumen [tn]": "1,3",
         "Precio unitario [$/tn]": "60",
         "Monto Total [$]": "78"
     },
@@ -3175,9 +3175,9 @@
         "Estado": "São Paulo",
         "Región": "Sudeste",
         "Producto": "NAZOE-009",
-        "Volumen [tn]": "0.206666667",
+        "Volumen [tn]": "0,206666667",
         "Precio unitario [$/tn]": "60",
-        "Monto Total [$]": "12.4"
+        "Monto Total [$]": "12,4"
     },
     {
         "Nro. Operación": "266",
@@ -3211,7 +3211,7 @@
         "Estado": "Río Grande del Sur",
         "Región": "Sur",
         "Producto": "PSOIL-015",
-        "Volumen [tn]": "0.98",
+        "Volumen [tn]": "0,98",
         "Precio unitario [$/tn]": "250",
         "Monto Total [$]": "245"
     },
@@ -3223,7 +3223,7 @@
         "Estado": "São Paulo",
         "Región": "Sudeste",
         "Producto": "PSOIL-016",
-        "Volumen [tn]": "0.513333333",
+        "Volumen [tn]": "0,513333333",
         "Precio unitario [$/tn]": "350",
         "Monto Total [$]": "180"
     },
@@ -3235,9 +3235,9 @@
         "Estado": "Río Grande del Sur",
         "Región": "Sur",
         "Producto": "NAZOE-007",
-        "Volumen [tn]": "2.81",
+        "Volumen [tn]": "2,81",
         "Precio unitario [$/tn]": "170",
-        "Monto Total [$]": "477.7"
+        "Monto Total [$]": "477,7"
     },
     {
         "Nro. Operación": "271",
@@ -3249,7 +3249,7 @@
         "Producto": "KMAX-021",
         "Volumen [tn]": "2",
         "Precio unitario [$/tn]": "180",
-        "Monto Total [$]": "270.9"
+        "Monto Total [$]": "270,9"
     },
     {
         "Nro. Operación": "272",
@@ -3259,9 +3259,9 @@
         "Estado": "Mato Grosso",
         "Región": "Centro-Oeste",
         "Producto": "KMAX-019",
-        "Volumen [tn]": "0.856666667",
+        "Volumen [tn]": "0,856666667",
         "Precio unitario [$/tn]": "270",
-        "Monto Total [$]": "231.3"
+        "Monto Total [$]": "231,3"
     },
     {
         "Nro. Operación": "273",
@@ -3283,7 +3283,7 @@
         "Estado": "Mato Grosso",
         "Región": "Centro-Oeste",
         "Producto": "KMAX-021",
-        "Volumen [tn]": "0.7",
+        "Volumen [tn]": "0,7",
         "Precio unitario [$/tn]": "180",
         "Monto Total [$]": "126"
     },
@@ -3295,9 +3295,9 @@
         "Estado": "Bahía",
         "Región": "Nordeste",
         "Producto": "NAZOE-007",
-        "Volumen [tn]": "2.02",
+        "Volumen [tn]": "2,02",
         "Precio unitario [$/tn]": "60",
-        "Monto Total [$]": "121.2"
+        "Monto Total [$]": "121,2"
     },
     {
         "Nro. Operación": "276",
@@ -3307,7 +3307,7 @@
         "Estado": "Paraná",
         "Región": "Sur",
         "Producto": "KMAX-021",
-        "Volumen [tn]": "0.55",
+        "Volumen [tn]": "0,55",
         "Precio unitario [$/tn]": "180",
         "Monto Total [$]": "99"
     },
@@ -3333,7 +3333,7 @@
         "Producto": "KMAX-021",
         "Volumen [tn]": "2",
         "Precio unitario [$/tn]": "180",
-        "Monto Total [$]": "360.6"
+        "Monto Total [$]": "360,6"
     },
     {
         "Nro. Operación": "279",
@@ -3355,7 +3355,7 @@
         "Estado": "Distrito Federal",
         "Región": "Centro-Oeste",
         "Producto": "NAZOE-009",
-        "Volumen [tn]": "0.526666667",
+        "Volumen [tn]": "0,526666667",
         "Precio unitario [$/tn]": "60",
         "Monto Total [$]": "32"
     },
@@ -3367,9 +3367,9 @@
         "Estado": "São Paulo",
         "Región": "Sudeste",
         "Producto": "KMAX-021",
-        "Volumen [tn]": "0.62",
+        "Volumen [tn]": "0,62",
         "Precio unitario [$/tn]": "180",
-        "Monto Total [$]": "111.6"
+        "Monto Total [$]": "111,6"
     },
     {
         "Nro. Operación": "282",
@@ -3393,7 +3393,7 @@
         "Producto": "NAZOE-008",
         "Volumen [tn]": "2",
         "Precio unitario [$/tn]": "270",
-        "Monto Total [$]": "557.1"
+        "Monto Total [$]": "557,1"
     },
     {
         "Nro. Operación": "284",
@@ -3403,9 +3403,9 @@
         "Estado": "Mato Grosso",
         "Región": "Centro-Oeste",
         "Producto": "KMAX-021",
-        "Volumen [tn]": "0.676666667",
+        "Volumen [tn]": "0,676666667",
         "Precio unitario [$/tn]": "180",
-        "Monto Total [$]": "121.8"
+        "Monto Total [$]": "121,8"
     },
     {
         "Nro. Operación": "285",
@@ -3415,7 +3415,7 @@
         "Estado": "Santa Catarina",
         "Región": "Sur",
         "Producto": "NAZOE-009",
-        "Volumen [tn]": "1.36",
+        "Volumen [tn]": "1,36",
         "Precio unitario [$/tn]": "60",
         "Monto Total [$]": "82"
     },
@@ -3427,9 +3427,9 @@
         "Estado": "Río Grande del Sur",
         "Región": "Sur",
         "Producto": "KMAX-021",
-        "Volumen [tn]": "0.585",
+        "Volumen [tn]": "0,585",
         "Precio unitario [$/tn]": "180",
-        "Monto Total [$]": "105.3"
+        "Monto Total [$]": "105,3"
     },
     {
         "Nro. Operación": "287",
@@ -3441,7 +3441,7 @@
         "Producto": "NAZOE-007",
         "Volumen [tn]": "1",
         "Precio unitario [$/tn]": "270",
-        "Monto Total [$]": "314.55"
+        "Monto Total [$]": "314,55"
     },
     {
         "Nro. Operación": "288",
@@ -3451,7 +3451,7 @@
         "Estado": "Distrito Federal",
         "Región": "Centro-Oeste",
         "Producto": "PSOIL-017",
-        "Volumen [tn]": "0.273333333",
+        "Volumen [tn]": "0,273333333",
         "Precio unitario [$/tn]": "140",
         "Monto Total [$]": "38"
     },
@@ -3465,7 +3465,7 @@
         "Producto": "NAZOE-009",
         "Volumen [tn]": "2",
         "Precio unitario [$/tn]": "60",
-        "Monto Total [$]": "131.8"
+        "Monto Total [$]": "131,8"
     },
     {
         "Nro. Operación": "290",
@@ -3511,9 +3511,9 @@
         "Estado": "Santa Catarina",
         "Región": "Sur",
         "Producto": "KMAX-021",
-        "Volumen [tn]": "0.84",
+        "Volumen [tn]": "0,84",
         "Precio unitario [$/tn]": "180",
-        "Monto Total [$]": "151.2"
+        "Monto Total [$]": "151,2"
     },
     {
         "Nro. Operación": "294",
@@ -3523,9 +3523,9 @@
         "Estado": "Santa Catarina",
         "Región": "Sur",
         "Producto": "NAZOE-007",
-        "Volumen [tn]": "0.95",
+        "Volumen [tn]": "0,95",
         "Precio unitario [$/tn]": "270",
-        "Monto Total [$]": "256.5"
+        "Monto Total [$]": "256,5"
     },
     {
         "Nro. Operación": "295",
@@ -3547,9 +3547,9 @@
         "Estado": "Espírito Santo",
         "Región": "Sudeste",
         "Producto": "PSOIL-016",
-        "Volumen [tn]": "0.33",
+        "Volumen [tn]": "0,33",
         "Precio unitario [$/tn]": "350",
-        "Monto Total [$]": "115.5"
+        "Monto Total [$]": "115,5"
     },
     {
         "Nro. Operación": "297",
@@ -3559,9 +3559,9 @@
         "Estado": "Bahía",
         "Región": "Nordeste",
         "Producto": "PSOIL-015",
-        "Volumen [tn]": "5.09",
+        "Volumen [tn]": "5,09",
         "Precio unitario [$/tn]": "250",
-        "Monto Total [$]": "1272.5"
+        "Monto Total [$]": "1272,5"
     },
     {
         "Nro. Operación": "298",
@@ -3571,7 +3571,7 @@
         "Estado": "Santa Catarina",
         "Región": "Sur",
         "Producto": "NAZOE-007",
-        "Volumen [tn]": "5.32",
+        "Volumen [tn]": "5,32",
         "Precio unitario [$/tn]": "170",
         "Monto Total [$]": "904"
     },
@@ -3597,7 +3597,7 @@
         "Producto": "NAZOE-009",
         "Volumen [tn]": "4",
         "Precio unitario [$/tn]": "60",
-        "Monto Total [$]": "223.6"
+        "Monto Total [$]": "223,6"
     },
     {
         "Nro. Operación": "301",
@@ -3609,7 +3609,7 @@
         "Producto": "NAZOE-009",
         "Volumen [tn]": "4",
         "Precio unitario [$/tn]": "60",
-        "Monto Total [$]": "215.2"
+        "Monto Total [$]": "215,2"
     },
     {
         "Nro. Operación": "302",
@@ -3619,7 +3619,7 @@
         "Estado": "Bahía",
         "Región": "Nordeste",
         "Producto": "PSOIL-015",
-        "Volumen [tn]": "3.24",
+        "Volumen [tn]": "3,24",
         "Precio unitario [$/tn]": "250",
         "Monto Total [$]": "810"
     },
@@ -3631,7 +3631,7 @@
         "Estado": "Mato Grosso",
         "Región": "Centro-Oeste",
         "Producto": "NAZOE-009",
-        "Volumen [tn]": "4.44",
+        "Volumen [tn]": "4,44",
         "Precio unitario [$/tn]": "60",
         "Monto Total [$]": "266"
     },
@@ -3679,7 +3679,7 @@
         "Estado": "Paraná",
         "Región": "Sur",
         "Producto": "KMAX-021",
-        "Volumen [tn]": "6.25",
+        "Volumen [tn]": "6,25",
         "Precio unitario [$/tn]": "180",
         "Monto Total [$]": "1125"
     },
@@ -3693,7 +3693,7 @@
         "Producto": "NAZOE-008",
         "Volumen [tn]": "3",
         "Precio unitario [$/tn]": "270",
-        "Monto Total [$]": "752.4"
+        "Monto Total [$]": "752,4"
     },
     {
         "Nro. Operación": "309",
@@ -3715,7 +3715,7 @@
         "Estado": "Mato Grosso del Sur",
         "Región": "Centro-Oeste",
         "Producto": "KMAX-021",
-        "Volumen [tn]": "0.526666667",
+        "Volumen [tn]": "0,526666667",
         "Precio unitario [$/tn]": "180",
         "Monto Total [$]": "95"
     },
@@ -3739,7 +3739,7 @@
         "Estado": "Paraná",
         "Región": "Sur",
         "Producto": "KMAX-021",
-        "Volumen [tn]": "7.32",
+        "Volumen [tn]": "7,32",
         "Precio unitario [$/tn]": "180",
         "Monto Total [$]": "1.318"
     },
@@ -3763,9 +3763,9 @@
         "Estado": "Bahía",
         "Región": "Nordeste",
         "Producto": "PSOIL-015",
-        "Volumen [tn]": "0.55",
+        "Volumen [tn]": "0,55",
         "Precio unitario [$/tn]": "250",
-        "Monto Total [$]": "137.5"
+        "Monto Total [$]": "137,5"
     },
     {
         "Nro. Operación": "315",
@@ -3775,9 +3775,9 @@
         "Estado": "Santa Catarina",
         "Región": "Sur",
         "Producto": "KMAX-019",
-        "Volumen [tn]": "1.41",
+        "Volumen [tn]": "1,41",
         "Precio unitario [$/tn]": "270",
-        "Monto Total [$]": "380.7"
+        "Monto Total [$]": "380,7"
     },
     {
         "Nro. Operación": "316",
@@ -3787,9 +3787,9 @@
         "Estado": "Paraná",
         "Región": "Sur",
         "Producto": "KMAX-021",
-        "Volumen [tn]": "4.92",
+        "Volumen [tn]": "4,92",
         "Precio unitario [$/tn]": "180",
-        "Monto Total [$]": "885.6"
+        "Monto Total [$]": "885,6"
     },
     {
         "Nro. Operación": "317",
@@ -3799,7 +3799,7 @@
         "Estado": "Bahía",
         "Región": "Nordeste",
         "Producto": "KMAX-019",
-        "Volumen [tn]": "5.69",
+        "Volumen [tn]": "5,69",
         "Precio unitario [$/tn]": "270",
         "Monto Total [$]": "1.536"
     },
@@ -3823,9 +3823,9 @@
         "Estado": "Mato Grosso del Sur",
         "Región": "Centro-Oeste",
         "Producto": "PSOIL-017",
-        "Volumen [tn]": "2.14",
+        "Volumen [tn]": "2,14",
         "Precio unitario [$/tn]": "140",
-        "Monto Total [$]": "299.6"
+        "Monto Total [$]": "299,6"
     },
     {
         "Nro. Operación": "320",
@@ -3859,7 +3859,7 @@
         "Estado": "Mato Grosso",
         "Región": "Centro-Oeste",
         "Producto": "KMAX-019",
-        "Volumen [tn]": "0.6",
+        "Volumen [tn]": "0,6",
         "Precio unitario [$/tn]": "270",
         "Monto Total [$]": "162"
     },
@@ -3871,7 +3871,7 @@
         "Estado": "Mato Grosso del Sur",
         "Región": "Centro-Oeste",
         "Producto": "PSOIL-017",
-        "Volumen [tn]": "0.806666667",
+        "Volumen [tn]": "0,806666667",
         "Precio unitario [$/tn]": "140",
         "Monto Total [$]": "113"
     },
@@ -3883,7 +3883,7 @@
         "Estado": "Distrito Federal",
         "Región": "Centro-Oeste",
         "Producto": "NAZOE-009",
-        "Volumen [tn]": "1.3",
+        "Volumen [tn]": "1,3",
         "Precio unitario [$/tn]": "60",
         "Monto Total [$]": "78"
     },
@@ -3895,7 +3895,7 @@
         "Estado": "Mato Grosso",
         "Región": "Centro-Oeste",
         "Producto": "PSOIL-016",
-        "Volumen [tn]": "0.5",
+        "Volumen [tn]": "0,5",
         "Precio unitario [$/tn]": "350",
         "Monto Total [$]": "175"
     },
@@ -3907,7 +3907,7 @@
         "Estado": "Río Grande del Sur",
         "Región": "Sur",
         "Producto": "KMAX-019",
-        "Volumen [tn]": "1.7",
+        "Volumen [tn]": "1,7",
         "Precio unitario [$/tn]": "270",
         "Monto Total [$]": "459"
     },
@@ -3919,9 +3919,9 @@
         "Estado": "Santa Catarina",
         "Región": "Sur",
         "Producto": "KMAX-020",
-        "Volumen [tn]": "6.75",
+        "Volumen [tn]": "6,75",
         "Precio unitario [$/tn]": "370",
-        "Monto Total [$]": "2497.5"
+        "Monto Total [$]": "2497,5"
     },
     {
         "Nro. Operación": "328",
@@ -3931,9 +3931,9 @@
         "Estado": "São Paulo",
         "Región": "Sudeste",
         "Producto": "PSOIL-017",
-        "Volumen [tn]": "1.62",
+        "Volumen [tn]": "1,62",
         "Precio unitario [$/tn]": "140",
-        "Monto Total [$]": "226.8"
+        "Monto Total [$]": "226,8"
     },
     {
         "Nro. Operación": "329",
@@ -3943,9 +3943,9 @@
         "Estado": "Distrito Federal",
         "Región": "Centro-Oeste",
         "Producto": "PSOIL-017",
-        "Volumen [tn]": "2.98",
+        "Volumen [tn]": "2,98",
         "Precio unitario [$/tn]": "140",
-        "Monto Total [$]": "417.2"
+        "Monto Total [$]": "417,2"
     },
     {
         "Nro. Operación": "330",
@@ -3955,9 +3955,9 @@
         "Estado": "Mato Grosso del Sur",
         "Región": "Centro-Oeste",
         "Producto": "NAZOE-009",
-        "Volumen [tn]": "4.08",
+        "Volumen [tn]": "4,08",
         "Precio unitario [$/tn]": "60",
-        "Monto Total [$]": "244.8"
+        "Monto Total [$]": "244,8"
     },
     {
         "Nro. Operación": "331",
@@ -3969,7 +3969,7 @@
         "Producto": "NAZOE-009",
         "Volumen [tn]": "3",
         "Precio unitario [$/tn]": "60",
-        "Monto Total [$]": "199.6"
+        "Monto Total [$]": "199,6"
     },
     {
         "Nro. Operación": "332",
@@ -3993,7 +3993,7 @@
         "Producto": "KMAX-021",
         "Volumen [tn]": "2",
         "Precio unitario [$/tn]": "180",
-        "Monto Total [$]": "321.6"
+        "Monto Total [$]": "321,6"
     },
     {
         "Nro. Operación": "334",
@@ -4003,7 +4003,7 @@
         "Estado": "Santa Catarina",
         "Región": "Sur",
         "Producto": "NAZOE-009",
-        "Volumen [tn]": "7.32",
+        "Volumen [tn]": "7,32",
         "Precio unitario [$/tn]": "60",
         "Monto Total [$]": "439"
     },
@@ -4015,9 +4015,9 @@
         "Estado": "Paraná",
         "Región": "Sur",
         "Producto": "NAZOE-007",
-        "Volumen [tn]": "7.49",
+        "Volumen [tn]": "7,49",
         "Precio unitario [$/tn]": "170",
-        "Monto Total [$]": "1273.3"
+        "Monto Total [$]": "1273,3"
     },
     {
         "Nro. Operación": "336",
@@ -4027,7 +4027,7 @@
         "Estado": "Santa Catarina",
         "Región": "Sur",
         "Producto": "NAZOE-009",
-        "Volumen [tn]": "1.08",
+        "Volumen [tn]": "1,08",
         "Precio unitario [$/tn]": "60",
         "Monto Total [$]": "65"
     },
@@ -4039,9 +4039,9 @@
         "Estado": "Río Grande del Sur",
         "Región": "Sur",
         "Producto": "KMAX-021",
-        "Volumen [tn]": "1.94",
+        "Volumen [tn]": "1,94",
         "Precio unitario [$/tn]": "180",
-        "Monto Total [$]": "349.2"
+        "Monto Total [$]": "349,2"
     },
     {
         "Nro. Operación": "338",
@@ -4051,9 +4051,9 @@
         "Estado": "Goiás",
         "Región": "Centro-Oeste",
         "Producto": "NAZOE-007",
-        "Volumen [tn]": "1.18",
+        "Volumen [tn]": "1,18",
         "Precio unitario [$/tn]": "170",
-        "Monto Total [$]": "200.6"
+        "Monto Total [$]": "200,6"
     },
     {
         "Nro. Operación": "339",
@@ -4065,7 +4065,7 @@
         "Producto": "KMAX-021",
         "Volumen [tn]": "3",
         "Precio unitario [$/tn]": "180",
-        "Monto Total [$]": "580.8"
+        "Monto Total [$]": "580,8"
     },
     {
         "Nro. Operación": "340",
@@ -4077,7 +4077,7 @@
         "Producto": "NAZOE-009",
         "Volumen [tn]": "3",
         "Precio unitario [$/tn]": "60",
-        "Monto Total [$]": "185.2"
+        "Monto Total [$]": "185,2"
     },
     {
         "Nro. Operación": "341",
@@ -4089,7 +4089,7 @@
         "Producto": "NAZOE-009",
         "Volumen [tn]": "5",
         "Precio unitario [$/tn]": "60",
-        "Monto Total [$]": "288.8"
+        "Monto Total [$]": "288,8"
     },
     {
         "Nro. Operación": "342",
@@ -4099,9 +4099,9 @@
         "Estado": "Santa Catarina",
         "Región": "Sur",
         "Producto": "PSOIL-017",
-        "Volumen [tn]": "6.96",
+        "Volumen [tn]": "6,96",
         "Precio unitario [$/tn]": "140",
-        "Monto Total [$]": "974.4"
+        "Monto Total [$]": "974,4"
     },
     {
         "Nro. Operación": "343",
@@ -4111,9 +4111,9 @@
         "Estado": "Santa Catarina",
         "Región": "Sur",
         "Producto": "NAZOE-007",
-        "Volumen [tn]": "3.42",
+        "Volumen [tn]": "3,42",
         "Precio unitario [$/tn]": "170",
-        "Monto Total [$]": "581.4"
+        "Monto Total [$]": "581,4"
     },
     {
         "Nro. Operación": "344",
@@ -4123,9 +4123,9 @@
         "Estado": "Mato Grosso del Sur",
         "Región": "Centro-Oeste",
         "Producto": "KMAX-021",
-        "Volumen [tn]": "2.12",
+        "Volumen [tn]": "2,12",
         "Precio unitario [$/tn]": "180",
-        "Monto Total [$]": "381.6"
+        "Monto Total [$]": "381,6"
     },
     {
         "Nro. Operación": "345",
@@ -4135,7 +4135,7 @@
         "Estado": "Paraná",
         "Región": "Sur",
         "Producto": "NAZOE-009",
-        "Volumen [tn]": "1.95",
+        "Volumen [tn]": "1,95",
         "Precio unitario [$/tn]": "60",
         "Monto Total [$]": "117"
     },
@@ -4159,7 +4159,7 @@
         "Estado": "Paraná",
         "Región": "Sur",
         "Producto": "KMAX-019",
-        "Volumen [tn]": "0.57",
+        "Volumen [tn]": "0,57",
         "Precio unitario [$/tn]": "270",
         "Monto Total [$]": "154"
     },
@@ -4171,9 +4171,9 @@
         "Estado": "Bahía",
         "Región": "Nordeste",
         "Producto": "NAZOE-007",
-        "Volumen [tn]": "0.79",
+        "Volumen [tn]": "0,79",
         "Precio unitario [$/tn]": "170",
-        "Monto Total [$]": "134.3"
+        "Monto Total [$]": "134,3"
     },
     {
         "Nro. Operación": "349",
@@ -4219,7 +4219,7 @@
         "Estado": "Minas Gerais",
         "Región": "Sudeste",
         "Producto": "NAZOE-008",
-        "Volumen [tn]": "2.28",
+        "Volumen [tn]": "2,28",
         "Precio unitario [$/tn]": "270",
         "Monto Total [$]": "616"
     },
@@ -4231,7 +4231,7 @@
         "Estado": "Distrito Federal",
         "Región": "Centro-Oeste",
         "Producto": "PSOIL-017",
-        "Volumen [tn]": "3.56",
+        "Volumen [tn]": "3,56",
         "Precio unitario [$/tn]": "140",
         "Monto Total [$]": "498"
     },
@@ -4243,7 +4243,7 @@
         "Estado": "Mato Grosso",
         "Región": "Centro-Oeste",
         "Producto": "NAZOE-007",
-        "Volumen [tn]": "4.32",
+        "Volumen [tn]": "4,32",
         "Precio unitario [$/tn]": "170",
         "Monto Total [$]": "734"
     },
@@ -4267,7 +4267,7 @@
         "Estado": "Santa Catarina",
         "Región": "Sur",
         "Producto": "PSOIL-015",
-        "Volumen [tn]": "4.7",
+        "Volumen [tn]": "4,7",
         "Precio unitario [$/tn]": "250",
         "Monto Total [$]": "1175"
     },
@@ -4279,7 +4279,7 @@
         "Estado": "Mato Grosso",
         "Región": "Centro-Oeste",
         "Producto": "KMAX-019",
-        "Volumen [tn]": "4.72",
+        "Volumen [tn]": "4,72",
         "Precio unitario [$/tn]": "270",
         "Monto Total [$]": "1.274"
     },
@@ -4291,7 +4291,7 @@
         "Estado": "Santa Catarina",
         "Región": "Sur",
         "Producto": "PSOIL-015",
-        "Volumen [tn]": "7.2",
+        "Volumen [tn]": "7,2",
         "Precio unitario [$/tn]": "250",
         "Monto Total [$]": "1800"
     },
@@ -4315,9 +4315,9 @@
         "Estado": "Mato Grosso",
         "Región": "Centro-Oeste",
         "Producto": "NAZOE-009",
-        "Volumen [tn]": "0.62",
+        "Volumen [tn]": "0,62",
         "Precio unitario [$/tn]": "60",
-        "Monto Total [$]": "37.2"
+        "Monto Total [$]": "37,2"
     },
     {
         "Nro. Operación": "361",
@@ -4327,9 +4327,9 @@
         "Estado": "Bahía",
         "Región": "Nordeste",
         "Producto": "KMAX-020",
-        "Volumen [tn]": "6.79",
+        "Volumen [tn]": "6,79",
         "Precio unitario [$/tn]": "370",
-        "Monto Total [$]": "2512.3"
+        "Monto Total [$]": "2512,3"
     },
     {
         "Nro. Operación": "362",
@@ -4353,7 +4353,7 @@
         "Producto": "KMAX-019",
         "Volumen [tn]": "2",
         "Precio unitario [$/tn]": "270",
-        "Monto Total [$]": "408.6"
+        "Monto Total [$]": "408,6"
     },
     {
         "Nro. Operación": "364",
@@ -4363,9 +4363,9 @@
         "Estado": "Paraná",
         "Región": "Sur",
         "Producto": "NAZOE-009",
-        "Volumen [tn]": "3.67",
+        "Volumen [tn]": "3,67",
         "Precio unitario [$/tn]": "60",
-        "Monto Total [$]": "220.2"
+        "Monto Total [$]": "220,2"
     },
     {
         "Nro. Operación": "365",
@@ -4375,9 +4375,9 @@
         "Estado": "Santa Catarina",
         "Región": "Sur",
         "Producto": "NAZOE-009",
-        "Volumen [tn]": "1.48",
+        "Volumen [tn]": "1,48",
         "Precio unitario [$/tn]": "60",
-        "Monto Total [$]": "88.8"
+        "Monto Total [$]": "88,8"
     },
     {
         "Nro. Operación": "366",
@@ -4387,9 +4387,9 @@
         "Estado": "Río Grande del Sur",
         "Región": "Sur",
         "Producto": "KMAX-021",
-        "Volumen [tn]": "6.92",
+        "Volumen [tn]": "6,92",
         "Precio unitario [$/tn]": "180",
-        "Monto Total [$]": "1245.6"
+        "Monto Total [$]": "1245,6"
     },
     {
         "Nro. Operación": "367",
@@ -4401,7 +4401,7 @@
         "Producto": "NAZOE-009",
         "Volumen [tn]": "2",
         "Precio unitario [$/tn]": "60",
-        "Monto Total [$]": "91.6"
+        "Monto Total [$]": "91,6"
     },
     {
         "Nro. Operación": "368",
@@ -4411,9 +4411,9 @@
         "Estado": "Santa Catarina",
         "Región": "Sur",
         "Producto": "KMAX-021",
-        "Volumen [tn]": "5.04",
+        "Volumen [tn]": "5,04",
         "Precio unitario [$/tn]": "180",
-        "Monto Total [$]": "907.2"
+        "Monto Total [$]": "907,2"
     },
     {
         "Nro. Operación": "369",
@@ -4437,7 +4437,7 @@
         "Producto": "KMAX-019",
         "Volumen [tn]": "4",
         "Precio unitario [$/tn]": "270",
-        "Monto Total [$]": "1175.4"
+        "Monto Total [$]": "1175,4"
     },
     {
         "Nro. Operación": "371",
@@ -4495,9 +4495,9 @@
         "Estado": "Minas Gerais",
         "Región": "Sudeste",
         "Producto": "KMAX-021",
-        "Volumen [tn]": "3.86",
+        "Volumen [tn]": "3,86",
         "Precio unitario [$/tn]": "180",
-        "Monto Total [$]": "694.8"
+        "Monto Total [$]": "694,8"
     },
     {
         "Nro. Operación": "376",
@@ -4519,7 +4519,7 @@
         "Estado": "Mato Grosso",
         "Región": "Centro-Oeste",
         "Producto": "PSOIL-015",
-        "Volumen [tn]": "0.38",
+        "Volumen [tn]": "0,38",
         "Precio unitario [$/tn]": "250",
         "Monto Total [$]": "95"
     },
@@ -4543,7 +4543,7 @@
         "Estado": "Río de Janeiro",
         "Región": "Sudeste",
         "Producto": "NAZOE-009",
-        "Volumen [tn]": "2.06",
+        "Volumen [tn]": "2,06",
         "Precio unitario [$/tn]": "60",
         "Monto Total [$]": "124"
     },
@@ -4567,7 +4567,7 @@
         "Estado": "Mato Grosso",
         "Región": "Centro-Oeste",
         "Producto": "PSOIL-015",
-        "Volumen [tn]": "0.36",
+        "Volumen [tn]": "0,36",
         "Precio unitario [$/tn]": "250",
         "Monto Total [$]": "90"
     },
@@ -4579,9 +4579,9 @@
         "Estado": "Santa Catarina",
         "Región": "Sur",
         "Producto": "PSOIL-015",
-        "Volumen [tn]": "3.65",
+        "Volumen [tn]": "3,65",
         "Precio unitario [$/tn]": "250",
-        "Monto Total [$]": "912.5"
+        "Monto Total [$]": "912,5"
     },
     {
         "Nro. Operación": "383",
@@ -4591,7 +4591,7 @@
         "Estado": "Santa Catarina",
         "Región": "Sur",
         "Producto": "KMAX-020",
-        "Volumen [tn]": "0.5",
+        "Volumen [tn]": "0,5",
         "Precio unitario [$/tn]": "370",
         "Monto Total [$]": "185"
     },
@@ -4603,9 +4603,9 @@
         "Estado": "Distrito Federal",
         "Región": "Centro-Oeste",
         "Producto": "NAZOE-009",
-        "Volumen [tn]": "0.98",
+        "Volumen [tn]": "0,98",
         "Precio unitario [$/tn]": "60",
-        "Monto Total [$]": "58.8"
+        "Monto Total [$]": "58,8"
     },
     {
         "Nro. Operación": "385",
@@ -4627,7 +4627,7 @@
         "Estado": "Río Grande del Sur",
         "Región": "Sur",
         "Producto": "KMAX-021",
-        "Volumen [tn]": "4.95",
+        "Volumen [tn]": "4,95",
         "Precio unitario [$/tn]": "180",
         "Monto Total [$]": "891"
     },
@@ -4651,9 +4651,9 @@
         "Estado": "Santa Catarina",
         "Región": "Sur",
         "Producto": "KMAX-019",
-        "Volumen [tn]": "3.57",
+        "Volumen [tn]": "3,57",
         "Precio unitario [$/tn]": "270",
-        "Monto Total [$]": "963.9"
+        "Monto Total [$]": "963,9"
     },
     {
         "Nro. Operación": "389",
@@ -4663,7 +4663,7 @@
         "Estado": "Mato Grosso del Sur",
         "Región": "Centro-Oeste",
         "Producto": "PSOIL-016",
-        "Volumen [tn]": "1.74",
+        "Volumen [tn]": "1,74",
         "Precio unitario [$/tn]": "350",
         "Monto Total [$]": "609"
     },
@@ -4677,7 +4677,7 @@
         "Producto": "KMAX-019",
         "Volumen [tn]": "2",
         "Precio unitario [$/tn]": "270",
-        "Monto Total [$]": "412.2"
+        "Monto Total [$]": "412,2"
     },
     {
         "Nro. Operación": "391",
@@ -4687,7 +4687,7 @@
         "Estado": "Mato Grosso",
         "Región": "Centro-Oeste",
         "Producto": "NAZOE-007",
-        "Volumen [tn]": "0.753333333",
+        "Volumen [tn]": "0,753333333",
         "Precio unitario [$/tn]": "170",
         "Monto Total [$]": "128"
     },
@@ -4701,7 +4701,7 @@
         "Producto": "KMAX-021",
         "Volumen [tn]": "4",
         "Precio unitario [$/tn]": "180",
-        "Monto Total [$]": "668.4"
+        "Monto Total [$]": "668,4"
     },
     {
         "Nro. Operación": "393",
@@ -4711,7 +4711,7 @@
         "Estado": "Paraná",
         "Región": "Sur",
         "Producto": "KMAX-020",
-        "Volumen [tn]": "7.16",
+        "Volumen [tn]": "7,16",
         "Precio unitario [$/tn]": "370",
         "Monto Total [$]": "2.649"
     },
@@ -4735,7 +4735,7 @@
         "Estado": "Espírito Santo",
         "Región": "Sudeste",
         "Producto": "NAZOE-007",
-        "Volumen [tn]": "0.873333333",
+        "Volumen [tn]": "0,873333333",
         "Precio unitario [$/tn]": "170",
         "Monto Total [$]": "148"
     },
@@ -4759,7 +4759,7 @@
         "Estado": "Minas Gerais",
         "Región": "Sudeste",
         "Producto": "PSOIL-017",
-        "Volumen [tn]": "0.786666667",
+        "Volumen [tn]": "0,786666667",
         "Precio unitario [$/tn]": "140",
         "Monto Total [$]": "110"
     },
@@ -4771,7 +4771,7 @@
         "Estado": "Río Grande del Sur",
         "Región": "Sur",
         "Producto": "NAZOE-009",
-        "Volumen [tn]": "6.6",
+        "Volumen [tn]": "6,6",
         "Precio unitario [$/tn]": "60",
         "Monto Total [$]": "396"
     },
@@ -4783,9 +4783,9 @@
         "Estado": "Mato Grosso",
         "Región": "Centro-Oeste",
         "Producto": "NAZOE-009",
-        "Volumen [tn]": "4.78",
+        "Volumen [tn]": "4,78",
         "Precio unitario [$/tn]": "60",
-        "Monto Total [$]": "286.8"
+        "Monto Total [$]": "286,8"
     },
     {
         "Nro. Operación": "400",
@@ -4807,9 +4807,9 @@
         "Estado": "Minas Gerais",
         "Región": "Sudeste",
         "Producto": "NAZOE-008",
-        "Volumen [tn]": "4.86",
+        "Volumen [tn]": "4,86",
         "Precio unitario [$/tn]": "270",
-        "Monto Total [$]": "1312.2"
+        "Monto Total [$]": "1312,2"
     },
     {
         "Nro. Operación": "402",
@@ -4819,9 +4819,9 @@
         "Estado": "Mato Grosso del Sur",
         "Región": "Centro-Oeste",
         "Producto": "PSOIL-017",
-        "Volumen [tn]": "2.92",
+        "Volumen [tn]": "2,92",
         "Precio unitario [$/tn]": "140",
-        "Monto Total [$]": "408.8"
+        "Monto Total [$]": "408,8"
     },
     {
         "Nro. Operación": "403",
@@ -4831,7 +4831,7 @@
         "Estado": "Santa Catarina",
         "Región": "Sur",
         "Producto": "NAZOE-007",
-        "Volumen [tn]": "2.1",
+        "Volumen [tn]": "2,1",
         "Precio unitario [$/tn]": "170",
         "Monto Total [$]": "357"
     },
@@ -4843,7 +4843,7 @@
         "Estado": "Paraná",
         "Región": "Sur",
         "Producto": "NAZOE-007",
-        "Volumen [tn]": "6.72",
+        "Volumen [tn]": "6,72",
         "Precio unitario [$/tn]": "170",
         "Monto Total [$]": "1.142"
     },
@@ -4855,7 +4855,7 @@
         "Estado": "Mato Grosso del Sur",
         "Región": "Centro-Oeste",
         "Producto": "PSOIL-017",
-        "Volumen [tn]": "3.44",
+        "Volumen [tn]": "3,44",
         "Precio unitario [$/tn]": "140",
         "Monto Total [$]": "482"
     },
@@ -4867,7 +4867,7 @@
         "Estado": "Distrito Federal",
         "Región": "Centro-Oeste",
         "Producto": "NAZOE-009",
-        "Volumen [tn]": "1.42",
+        "Volumen [tn]": "1,42",
         "Precio unitario [$/tn]": "60",
         "Monto Total [$]": "85"
     },
@@ -4879,9 +4879,9 @@
         "Estado": "Santa Catarina",
         "Región": "Sur",
         "Producto": "NAZOE-009",
-        "Volumen [tn]": "1.98",
+        "Volumen [tn]": "1,98",
         "Precio unitario [$/tn]": "60",
-        "Monto Total [$]": "118.8"
+        "Monto Total [$]": "118,8"
     },
     {
         "Nro. Operación": "408",
@@ -4951,7 +4951,7 @@
         "Estado": "Minas Gerais",
         "Región": "Sudeste",
         "Producto": "PSOIL-016",
-        "Volumen [tn]": "0.6",
+        "Volumen [tn]": "0,6",
         "Precio unitario [$/tn]": "350",
         "Monto Total [$]": "210"
     },
@@ -4965,7 +4965,7 @@
         "Producto": "KMAX-021",
         "Volumen [tn]": "4",
         "Precio unitario [$/tn]": "180",
-        "Monto Total [$]": "699.6"
+        "Monto Total [$]": "699,6"
     },
     {
         "Nro. Operación": "415",
@@ -4975,9 +4975,9 @@
         "Estado": "Santa Catarina",
         "Región": "Sur",
         "Producto": "KMAX-021",
-        "Volumen [tn]": "3.26",
+        "Volumen [tn]": "3,26",
         "Precio unitario [$/tn]": "180",
-        "Monto Total [$]": "586.8"
+        "Monto Total [$]": "586,8"
     },
     {
         "Nro. Operación": "416",
@@ -5011,9 +5011,9 @@
         "Estado": "Paraná",
         "Región": "Sur",
         "Producto": "PSOIL-016",
-        "Volumen [tn]": "4.89",
+        "Volumen [tn]": "4,89",
         "Precio unitario [$/tn]": "350",
-        "Monto Total [$]": "1711.5"
+        "Monto Total [$]": "1711,5"
     },
     {
         "Nro. Operación": "419",
@@ -5023,9 +5023,9 @@
         "Estado": "Distrito Federal",
         "Región": "Centro-Oeste",
         "Producto": "NAZOE-009",
-        "Volumen [tn]": "0.473333333",
+        "Volumen [tn]": "0,473333333",
         "Precio unitario [$/tn]": "60",
-        "Monto Total [$]": "28.4"
+        "Monto Total [$]": "28,4"
     },
     {
         "Nro. Operación": "420",
@@ -5035,7 +5035,7 @@
         "Estado": "Minas Gerais",
         "Región": "Sudeste",
         "Producto": "NAZOE-008",
-        "Volumen [tn]": "0.7",
+        "Volumen [tn]": "0,7",
         "Precio unitario [$/tn]": "270",
         "Monto Total [$]": "189"
     },
@@ -5047,9 +5047,9 @@
         "Estado": "Santa Catarina",
         "Región": "Sur",
         "Producto": "KMAX-021",
-        "Volumen [tn]": "3.74",
+        "Volumen [tn]": "3,74",
         "Precio unitario [$/tn]": "180",
-        "Monto Total [$]": "673.2"
+        "Monto Total [$]": "673,2"
     },
     {
         "Nro. Operación": "422",
@@ -5059,9 +5059,9 @@
         "Estado": "Santa Catarina",
         "Región": "Sur",
         "Producto": "KMAX-021",
-        "Volumen [tn]": "5.43",
+        "Volumen [tn]": "5,43",
         "Precio unitario [$/tn]": "180",
-        "Monto Total [$]": "977.4"
+        "Monto Total [$]": "977,4"
     },
     {
         "Nro. Operación": "423",
@@ -5119,9 +5119,9 @@
         "Estado": "Minas Gerais",
         "Región": "Sudeste",
         "Producto": "PSOIL-017",
-        "Volumen [tn]": "2.52",
+        "Volumen [tn]": "2,52",
         "Precio unitario [$/tn]": "140",
-        "Monto Total [$]": "352.8"
+        "Monto Total [$]": "352,8"
     },
     {
         "Nro. Operación": "428",
@@ -5143,9 +5143,9 @@
         "Estado": "Santa Catarina",
         "Región": "Sur",
         "Producto": "PSOIL-017",
-        "Volumen [tn]": "2.99",
+        "Volumen [tn]": "2,99",
         "Precio unitario [$/tn]": "140",
-        "Monto Total [$]": "418.6"
+        "Monto Total [$]": "418,6"
     },
     {
         "Nro. Operación": "430",
@@ -5167,9 +5167,9 @@
         "Estado": "Paraná",
         "Región": "Sur",
         "Producto": "KMAX-021",
-        "Volumen [tn]": "0.88",
+        "Volumen [tn]": "0,88",
         "Precio unitario [$/tn]": "180",
-        "Monto Total [$]": "158.4"
+        "Monto Total [$]": "158,4"
     },
     {
         "Nro. Operación": "432",
@@ -5191,7 +5191,7 @@
         "Estado": "Distrito Federal",
         "Región": "Centro-Oeste",
         "Producto": "KMAX-019",
-        "Volumen [tn]": "0.8",
+        "Volumen [tn]": "0,8",
         "Precio unitario [$/tn]": "270",
         "Monto Total [$]": "216"
     },
@@ -5203,9 +5203,9 @@
         "Estado": "Bahía",
         "Región": "Nordeste",
         "Producto": "KMAX-020",
-        "Volumen [tn]": "4.89",
+        "Volumen [tn]": "4,89",
         "Precio unitario [$/tn]": "370",
-        "Monto Total [$]": "1809.3"
+        "Monto Total [$]": "1809,3"
     },
     {
         "Nro. Operación": "435",
@@ -5215,9 +5215,9 @@
         "Estado": "Santa Catarina",
         "Región": "Sur",
         "Producto": "NAZOE-009",
-        "Volumen [tn]": "6.84",
+        "Volumen [tn]": "6,84",
         "Precio unitario [$/tn]": "60",
-        "Monto Total [$]": "410.4"
+        "Monto Total [$]": "410,4"
     },
     {
         "Nro. Operación": "436",
@@ -5227,7 +5227,7 @@
         "Estado": "Espírito Santo",
         "Región": "Sudeste",
         "Producto": "PSOIL-015",
-        "Volumen [tn]": "0.713333333",
+        "Volumen [tn]": "0,713333333",
         "Precio unitario [$/tn]": "250",
         "Monto Total [$]": "178"
     },
@@ -5239,7 +5239,7 @@
         "Estado": "Paraná",
         "Región": "Sur",
         "Producto": "NAZOE-009",
-        "Volumen [tn]": "1.35",
+        "Volumen [tn]": "1,35",
         "Precio unitario [$/tn]": "60",
         "Monto Total [$]": "81"
     },
@@ -5251,7 +5251,7 @@
         "Estado": "Santa Catarina",
         "Región": "Sur",
         "Producto": "PSOIL-015",
-        "Volumen [tn]": "3.84",
+        "Volumen [tn]": "3,84",
         "Precio unitario [$/tn]": "250",
         "Monto Total [$]": "960"
     },
@@ -5263,9 +5263,9 @@
         "Estado": "Paraná",
         "Región": "Sur",
         "Producto": "KMAX-021",
-        "Volumen [tn]": "3.21",
+        "Volumen [tn]": "3,21",
         "Precio unitario [$/tn]": "180",
-        "Monto Total [$]": "577.8"
+        "Monto Total [$]": "577,8"
     },
     {
         "Nro. Operación": "440",
@@ -5275,7 +5275,7 @@
         "Estado": "Santa Catarina",
         "Región": "Sur",
         "Producto": "PSOIL-015",
-        "Volumen [tn]": "2.7",
+        "Volumen [tn]": "2,7",
         "Precio unitario [$/tn]": "250",
         "Monto Total [$]": "675"
     },
@@ -5289,7 +5289,7 @@
         "Producto": "NAZOE-009",
         "Volumen [tn]": "3",
         "Precio unitario [$/tn]": "60",
-        "Monto Total [$]": "183.2"
+        "Monto Total [$]": "183,2"
     },
     {
         "Nro. Operación": "442",
@@ -5299,9 +5299,9 @@
         "Estado": "Santa Catarina",
         "Región": "Sur",
         "Producto": "KMAX-019",
-        "Volumen [tn]": "5.91",
+        "Volumen [tn]": "5,91",
         "Precio unitario [$/tn]": "270",
-        "Monto Total [$]": "1595.7"
+        "Monto Total [$]": "1595,7"
     },
     {
         "Nro. Operación": "443",
@@ -5311,9 +5311,9 @@
         "Estado": "Mato Grosso del Sur",
         "Región": "Centro-Oeste",
         "Producto": "KMAX-021",
-        "Volumen [tn]": "0.88",
+        "Volumen [tn]": "0,88",
         "Precio unitario [$/tn]": "180",
-        "Monto Total [$]": "158.4"
+        "Monto Total [$]": "158,4"
     },
     {
         "Nro. Operación": "444",
@@ -5323,7 +5323,7 @@
         "Estado": "Distrito Federal",
         "Región": "Centro-Oeste",
         "Producto": "PSOIL-017",
-        "Volumen [tn]": "0.586666667",
+        "Volumen [tn]": "0,586666667",
         "Precio unitario [$/tn]": "140",
         "Monto Total [$]": "82"
     },
@@ -5335,7 +5335,7 @@
         "Estado": "Bahía",
         "Región": "Nordeste",
         "Producto": "PSOIL-015",
-        "Volumen [tn]": "5.12",
+        "Volumen [tn]": "5,12",
         "Precio unitario [$/tn]": "250",
         "Monto Total [$]": "1280"
     },
@@ -5359,9 +5359,9 @@
         "Estado": "Santa Catarina",
         "Región": "Sur",
         "Producto": "PSOIL-017",
-        "Volumen [tn]": "3.67",
+        "Volumen [tn]": "3,67",
         "Precio unitario [$/tn]": "140",
-        "Monto Total [$]": "513.8"
+        "Monto Total [$]": "513,8"
     },
     {
         "Nro. Operación": "448",
@@ -5385,7 +5385,7 @@
         "Producto": "KMAX-019",
         "Volumen [tn]": "4",
         "Precio unitario [$/tn]": "270",
-        "Monto Total [$]": "1153.8"
+        "Monto Total [$]": "1153,8"
     },
     {
         "Nro. Operación": "450",
@@ -5397,7 +5397,7 @@
         "Producto": "KMAX-019",
         "Volumen [tn]": "4",
         "Precio unitario [$/tn]": "270",
-        "Monto Total [$]": "1033.2"
+        "Monto Total [$]": "1033,2"
     },
     {
         "Nro. Operación": "451",
@@ -5407,7 +5407,7 @@
         "Estado": "Santa Catarina",
         "Región": "Sur",
         "Producto": "PSOIL-015",
-        "Volumen [tn]": "1.48",
+        "Volumen [tn]": "1,48",
         "Precio unitario [$/tn]": "250",
         "Monto Total [$]": "370"
     },
@@ -5419,7 +5419,7 @@
         "Estado": "Minas Gerais",
         "Región": "Sudeste",
         "Producto": "NAZOE-007",
-        "Volumen [tn]": "0.573333333",
+        "Volumen [tn]": "0,573333333",
         "Precio unitario [$/tn]": "170",
         "Monto Total [$]": "97"
     },
@@ -5431,7 +5431,7 @@
         "Estado": "Río Grande del Sur",
         "Región": "Sur",
         "Producto": "PSOIL-015",
-        "Volumen [tn]": "4.58",
+        "Volumen [tn]": "4,58",
         "Precio unitario [$/tn]": "250",
         "Monto Total [$]": "1145"
     },
@@ -5455,7 +5455,7 @@
         "Estado": "Santa Catarina",
         "Región": "Sur",
         "Producto": "KMAX-021",
-        "Volumen [tn]": "3.41",
+        "Volumen [tn]": "3,41",
         "Precio unitario [$/tn]": "180",
         "Monto Total [$]": "614"
     },
@@ -5515,9 +5515,9 @@
         "Estado": "Río Grande del Sur",
         "Región": "Sur",
         "Producto": "PSOIL-017",
-        "Volumen [tn]": "2.52",
+        "Volumen [tn]": "2,52",
         "Precio unitario [$/tn]": "140",
-        "Monto Total [$]": "352.8"
+        "Monto Total [$]": "352,8"
     },
     {
         "Nro. Operación": "461",
@@ -5527,9 +5527,9 @@
         "Estado": "Santa Catarina",
         "Región": "Sur",
         "Producto": "KMAX-020",
-        "Volumen [tn]": "7.43",
+        "Volumen [tn]": "7,43",
         "Precio unitario [$/tn]": "370",
-        "Monto Total [$]": "2749.1"
+        "Monto Total [$]": "2749,1"
     },
     {
         "Nro. Operación": "462",
@@ -5539,7 +5539,7 @@
         "Estado": "Goiás",
         "Región": "Centro-Oeste",
         "Producto": "PSOIL-015",
-        "Volumen [tn]": "2.46",
+        "Volumen [tn]": "2,46",
         "Precio unitario [$/tn]": "250",
         "Monto Total [$]": "615"
     },
@@ -5551,7 +5551,7 @@
         "Estado": "Santa Catarina",
         "Región": "Sur",
         "Producto": "PSOIL-016",
-        "Volumen [tn]": "1.08",
+        "Volumen [tn]": "1,08",
         "Precio unitario [$/tn]": "350",
         "Monto Total [$]": "378"
     },
@@ -5575,9 +5575,9 @@
         "Estado": "Río Grande del Sur",
         "Región": "Sur",
         "Producto": "KMAX-021",
-        "Volumen [tn]": "3.92",
+        "Volumen [tn]": "3,92",
         "Precio unitario [$/tn]": "180",
-        "Monto Total [$]": "705.6"
+        "Monto Total [$]": "705,6"
     },
     {
         "Nro. Operación": "466",
@@ -5589,7 +5589,7 @@
         "Producto": "NAZOE-008",
         "Volumen [tn]": "4",
         "Precio unitario [$/tn]": "270",
-        "Monto Total [$]": "1049.4"
+        "Monto Total [$]": "1049,4"
     },
     {
         "Nro. Operación": "467",
@@ -5599,7 +5599,7 @@
         "Estado": "Santa Catarina",
         "Región": "Sur",
         "Producto": "NAZOE-009",
-        "Volumen [tn]": "3.38",
+        "Volumen [tn]": "3,38",
         "Precio unitario [$/tn]": "60",
         "Monto Total [$]": "203"
     },
@@ -5613,7 +5613,7 @@
         "Producto": "NAZOE-008",
         "Volumen [tn]": "4",
         "Precio unitario [$/tn]": "270",
-        "Monto Total [$]": "1011.6"
+        "Monto Total [$]": "1011,6"
     },
     {
         "Nro. Operación": "469",
@@ -5635,9 +5635,9 @@
         "Estado": "Mato Grosso",
         "Región": "Centro-Oeste",
         "Producto": "KMAX-019",
-        "Volumen [tn]": "4.04",
+        "Volumen [tn]": "4,04",
         "Precio unitario [$/tn]": "270",
-        "Monto Total [$]": "1090.8"
+        "Monto Total [$]": "1090,8"
     },
     {
         "Nro. Operación": "471",
@@ -5659,7 +5659,7 @@
         "Estado": "Distrito Federal",
         "Región": "Centro-Oeste",
         "Producto": "PSOIL-016",
-        "Volumen [tn]": "0.58",
+        "Volumen [tn]": "0,58",
         "Precio unitario [$/tn]": "350",
         "Monto Total [$]": "203"
     },
@@ -5671,7 +5671,7 @@
         "Estado": "Paraná",
         "Región": "Sur",
         "Producto": "PSOIL-017",
-        "Volumen [tn]": "3.45",
+        "Volumen [tn]": "3,45",
         "Precio unitario [$/tn]": "140",
         "Monto Total [$]": "483"
     },
@@ -5683,7 +5683,7 @@
         "Estado": "Mato Grosso",
         "Región": "Centro-Oeste",
         "Producto": "NAZOE-009",
-        "Volumen [tn]": "2.38",
+        "Volumen [tn]": "2,38",
         "Precio unitario [$/tn]": "60",
         "Monto Total [$]": "143"
     },
@@ -5695,7 +5695,7 @@
         "Estado": "Santa Catarina",
         "Región": "Sur",
         "Producto": "PSOIL-017",
-        "Volumen [tn]": "1.35",
+        "Volumen [tn]": "1,35",
         "Precio unitario [$/tn]": "140",
         "Monto Total [$]": "189"
     },
@@ -5745,7 +5745,7 @@
         "Producto": "KMAX-021",
         "Volumen [tn]": "4",
         "Precio unitario [$/tn]": "180",
-        "Monto Total [$]": "687.6"
+        "Monto Total [$]": "687,6"
     },
     {
         "Nro. Operación": "480",
@@ -5755,9 +5755,9 @@
         "Estado": "Paraná",
         "Región": "Sur",
         "Producto": "KMAX-021",
-        "Volumen [tn]": "2.79",
+        "Volumen [tn]": "2,79",
         "Precio unitario [$/tn]": "180",
-        "Monto Total [$]": "502.2"
+        "Monto Total [$]": "502,2"
     },
     {
         "Nro. Operación": "481",
@@ -5779,7 +5779,7 @@
         "Estado": "Río Grande del Sur",
         "Región": "Sur",
         "Producto": "KMAX-019",
-        "Volumen [tn]": "6.98",
+        "Volumen [tn]": "6,98",
         "Precio unitario [$/tn]": "270",
         "Monto Total [$]": "1.885"
     },
@@ -5875,9 +5875,9 @@
         "Estado": "Mato Grosso del Sur",
         "Región": "Centro-Oeste",
         "Producto": "KMAX-019",
-        "Volumen [tn]": "0.413333333",
+        "Volumen [tn]": "0,413333333",
         "Precio unitario [$/tn]": "270",
-        "Monto Total [$]": "111.6"
+        "Monto Total [$]": "111,6"
     },
     {
         "Nro. Operación": "491",
@@ -5887,7 +5887,7 @@
         "Estado": "Santa Catarina",
         "Región": "Sur",
         "Producto": "KMAX-019",
-        "Volumen [tn]": "3.11",
+        "Volumen [tn]": "3,11",
         "Precio unitario [$/tn]": "270",
         "Monto Total [$]": "840"
     },
@@ -5923,9 +5923,9 @@
         "Estado": "Espírito Santo",
         "Región": "Sudeste",
         "Producto": "KMAX-019",
-        "Volumen [tn]": "2.58",
+        "Volumen [tn]": "2,58",
         "Precio unitario [$/tn]": "270",
-        "Monto Total [$]": "696.6"
+        "Monto Total [$]": "696,6"
     },
     {
         "Nro. Operación": "495",
@@ -5935,9 +5935,9 @@
         "Estado": "Mato Grosso",
         "Región": "Centro-Oeste",
         "Producto": "KMAX-019",
-        "Volumen [tn]": "1.96",
+        "Volumen [tn]": "1,96",
         "Precio unitario [$/tn]": "270",
-        "Monto Total [$]": "529.2"
+        "Monto Total [$]": "529,2"
     },
     {
         "Nro. Operación": "496",
@@ -5983,7 +5983,7 @@
         "Estado": "Paraná",
         "Región": "Sur",
         "Producto": "NAZOE-009",
-        "Volumen [tn]": "2.16",
+        "Volumen [tn]": "2,16",
         "Precio unitario [$/tn]": "60",
         "Monto Total [$]": "130"
     },
@@ -5995,9 +5995,9 @@
         "Estado": "Minas Gerais",
         "Región": "Sudeste",
         "Producto": "PSOIL-017",
-        "Volumen [tn]": "4.34",
+        "Volumen [tn]": "4,34",
         "Precio unitario [$/tn]": "140",
-        "Monto Total [$]": "607.6"
+        "Monto Total [$]": "607,6"
     },
     {
         "Nro. Operación": "501",
@@ -6007,7 +6007,7 @@
         "Estado": "Distrito Federal",
         "Región": "Centro-Oeste",
         "Producto": "KMAX-021",
-        "Volumen [tn]": "0.56",
+        "Volumen [tn]": "0,56",
         "Precio unitario [$/tn]": "180",
         "Monto Total [$]": "101"
     },
@@ -6031,7 +6031,7 @@
         "Estado": "Paraná",
         "Región": "Sur",
         "Producto": "PSOIL-017",
-        "Volumen [tn]": "6.68",
+        "Volumen [tn]": "6,68",
         "Precio unitario [$/tn]": "140",
         "Monto Total [$]": "935"
     },
@@ -6043,7 +6043,7 @@
         "Estado": "Bahía",
         "Región": "Nordeste",
         "Producto": "NAZOE-007",
-        "Volumen [tn]": "3.5",
+        "Volumen [tn]": "3,5",
         "Precio unitario [$/tn]": "270",
         "Monto Total [$]": "945"
     },
@@ -6055,9 +6055,9 @@
         "Estado": "Paraná",
         "Región": "Sur",
         "Producto": "NAZOE-007",
-        "Volumen [tn]": "4.52",
+        "Volumen [tn]": "4,52",
         "Precio unitario [$/tn]": "170",
-        "Monto Total [$]": "768.4"
+        "Monto Total [$]": "768,4"
     },
     {
         "Nro. Operación": "506",
@@ -6079,7 +6079,7 @@
         "Estado": "Río Grande del Sur",
         "Región": "Sur",
         "Producto": "KMAX-021",
-        "Volumen [tn]": "0.52",
+        "Volumen [tn]": "0,52",
         "Precio unitario [$/tn]": "180",
         "Monto Total [$]": "94"
     },
@@ -6115,7 +6115,7 @@
         "Estado": "Mato Grosso",
         "Región": "Centro-Oeste",
         "Producto": "PSOIL-017",
-        "Volumen [tn]": "0.56",
+        "Volumen [tn]": "0,56",
         "Precio unitario [$/tn]": "140",
         "Monto Total [$]": "78"
     },
@@ -6129,7 +6129,7 @@
         "Producto": "KMAX-019",
         "Volumen [tn]": "3",
         "Precio unitario [$/tn]": "270",
-        "Monto Total [$]": "757.8"
+        "Monto Total [$]": "757,8"
     },
     {
         "Nro. Operación": "512",
@@ -6139,7 +6139,7 @@
         "Estado": "Espírito Santo",
         "Región": "Sudeste",
         "Producto": "KMAX-021",
-        "Volumen [tn]": "3.34",
+        "Volumen [tn]": "3,34",
         "Precio unitario [$/tn]": "180",
         "Monto Total [$]": "601"
     },
@@ -6211,7 +6211,7 @@
         "Estado": "Bahía",
         "Región": "Nordeste",
         "Producto": "NAZOE-007",
-        "Volumen [tn]": "0.8645",
+        "Volumen [tn]": "0,8645",
         "Precio unitario [$/tn]": "60",
         "Monto Total [$]": "52"
     },
@@ -6285,7 +6285,7 @@
         "Producto": "NAZOE-008",
         "Volumen [tn]": "5",
         "Precio unitario [$/tn]": "270",
-        "Monto Total [$]": "1484.28"
+        "Monto Total [$]": "1484,28"
     },
     {
         "Nro. Operación": "525",
@@ -6297,7 +6297,7 @@
         "Producto": "NAZOE-009",
         "Volumen [tn]": "5",
         "Precio unitario [$/tn]": "60",
-        "Monto Total [$]": "300.58"
+        "Monto Total [$]": "300,58"
     },
     {
         "Nro. Operación": "526",
@@ -6309,7 +6309,7 @@
         "Producto": "KMAX-021",
         "Volumen [tn]": "7",
         "Precio unitario [$/tn]": "180",
-        "Monto Total [$]": "1173.06"
+        "Monto Total [$]": "1173,06"
     },
     {
         "Nro. Operación": "527",
@@ -6369,7 +6369,7 @@
         "Producto": "PSOIL-015",
         "Volumen [tn]": "2",
         "Precio unitario [$/tn]": "250",
-        "Monto Total [$]": "618.45"
+        "Monto Total [$]": "618,45"
     },
     {
         "Nro. Operación": "532",
@@ -6537,7 +6537,7 @@
         "Producto": "PSOIL-016",
         "Volumen [tn]": "3",
         "Precio unitario [$/tn]": "350",
-        "Monto Total [$]": "1173.06"
+        "Monto Total [$]": "1173,06"
     },
     {
         "Nro. Operación": "546",
@@ -6585,7 +6585,7 @@
         "Producto": "PSOIL-015",
         "Volumen [tn]": "4",
         "Precio unitario [$/tn]": "250",
-        "Monto Total [$]": "1097.25"
+        "Monto Total [$]": "1097,25"
     },
     {
         "Nro. Operación": "550",
@@ -6657,7 +6657,7 @@
         "Producto": "KMAX-021",
         "Volumen [tn]": "2",
         "Precio unitario [$/tn]": "180",
-        "Monto Total [$]": "375.06"
+        "Monto Total [$]": "375,06"
     },
     {
         "Nro. Operación": "556",
@@ -6681,7 +6681,7 @@
         "Producto": "NAZOE-009",
         "Volumen [tn]": "5",
         "Precio unitario [$/tn]": "60",
-        "Monto Total [$]": "324.52"
+        "Monto Total [$]": "324,52"
     },
     {
         "Nro. Operación": "558",
@@ -6751,7 +6751,7 @@
         "Estado": "Distrito Federal",
         "Región": "Centro-Oeste",
         "Producto": "NAZOE-007",
-        "Volumen [tn]": "0.5054",
+        "Volumen [tn]": "0,5054",
         "Precio unitario [$/tn]": "170",
         "Monto Total [$]": "86"
     },
@@ -6849,7 +6849,7 @@
         "Producto": "PSOIL-015",
         "Volumen [tn]": "4",
         "Precio unitario [$/tn]": "250",
-        "Monto Total [$]": "1103.9"
+        "Monto Total [$]": "1103,9"
     },
     {
         "Nro. Operación": "572",
@@ -6873,7 +6873,7 @@
         "Producto": "KMAX-021",
         "Volumen [tn]": "2",
         "Precio unitario [$/tn]": "180",
-        "Monto Total [$]": "359.1"
+        "Monto Total [$]": "359,1"
     },
     {
         "Nro. Operación": "574",
@@ -6897,7 +6897,7 @@
         "Producto": "KMAX-021",
         "Volumen [tn]": "2",
         "Precio unitario [$/tn]": "180",
-        "Monto Total [$]": "371.07"
+        "Monto Total [$]": "371,07"
     },
     {
         "Nro. Operación": "576",
@@ -6967,7 +6967,7 @@
         "Estado": "Minas Gerais",
         "Región": "Sudeste",
         "Producto": "PSOIL-015",
-        "Volumen [tn]": "0.753666667",
+        "Volumen [tn]": "0,753666667",
         "Precio unitario [$/tn]": "250",
         "Monto Total [$]": "188"
     },
@@ -7029,7 +7029,7 @@
         "Producto": "NAZOE-007",
         "Volumen [tn]": "2",
         "Precio unitario [$/tn]": "170",
-        "Monto Total [$]": "361.76"
+        "Monto Total [$]": "361,76"
     },
     {
         "Nro. Operación": "587",
@@ -7255,7 +7255,7 @@
         "Estado": "Paraná",
         "Región": "Sur",
         "Producto": "PSOIL-017",
-        "Volumen [tn]": "0.7847",
+        "Volumen [tn]": "0,7847",
         "Precio unitario [$/tn]": "140",
         "Monto Total [$]": "110"
     },
@@ -7507,7 +7507,7 @@
         "Estado": "Minas Gerais",
         "Región": "Sudeste",
         "Producto": "KMAX-019",
-        "Volumen [tn]": "0.7182",
+        "Volumen [tn]": "0,7182",
         "Precio unitario [$/tn]": "270",
         "Monto Total [$]": "194"
     },
@@ -7639,8 +7639,8 @@
         "Estado": "Mato Grosso del Sur",
         "Región": "Centro-Oeste",
         "Producto": "NAZOE-007",
-        "Volumen [tn]": "2.14",
+        "Volumen [tn]": "2,14",
         "Precio unitario [$/tn]": "170",
-        "Monto Total [$]": "363.8"
+        "Monto Total [$]": "363,8"
     }
 ]

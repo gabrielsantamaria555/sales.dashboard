@@ -36,12 +36,17 @@ async function initDashboard() {
       throw new Error('Datos vacíos o formato incorrecto');
     }
 
+
     // Procesar datos
     processedData = rawData.map((row, index) => {
       // Función auxiliar para convertir valores numéricos
       const toNumber = (val) => {
         if (typeof val === 'number') return val;
-        if (typeof val === 'string') return parseFloat(val.replace(',', '.'));
+        if (typeof val === 'string') {
+          const cleaned = val.replace(',', '.');
+          const num = parseFloat(cleaned);
+          return isNaN(num) ? 0 : num;
+        }
         return 0;
       };
 
@@ -62,7 +67,10 @@ async function initDashboard() {
     });
 
     console.log(`✓ Datos procesados: ${processedData.length} registros`);
-    console.log('✓ Primer registro:', processedData[0]);
+    if (processedData.length > 0) {
+      console.log('✓ Primer registro:', processedData[0]);
+      console.log('✓ Ejemplo: Operación', processedData[0].nroOperacion, '- Monto:', processedData[0].montoTotal);
+    }
 
     // Setup eventos y UI
     setupFilterSelects();
@@ -74,8 +82,9 @@ async function initDashboard() {
 
     console.log('✓ Dashboard listo');
   } catch (error) {
-    console.error('Error inicializando dashboard:', error);
+    console.error('❌ Error inicializando dashboard:', error);
     console.error('Stack:', error.stack);
+    document.body.innerHTML += '<div style="color:red;padding:20px"><h1>Error cargando dashboard</h1><p>' + error.message + '</p><p>Abre la consola (F12) para más detalles</p></div>';
   }
 }
 
@@ -231,9 +240,6 @@ function updateAllCharts() {
   createPriceChart(filteredData, 'priceChart');
   createVolumeChart(filteredData, 'volumeChart');
   createOperationsChart(filteredData, 'operationsChart');
-
-  // Mapa Brasil
-  renderBrazilMap(filteredData, 'brazilMapContainer');
 }
 
 // ============================================================

@@ -22,10 +22,9 @@ function createTimeSeriesChart(data, containerId = 'timeSeriesChart') {
   const monthlyVolume = Array(12).fill(0);
 
   data.forEach(row => {
-    const date = parseDate(row['Fecha Operación']);
-    const month = date.getMonth();
-    monthlySales[month] += parseFloat(row['Monto Total [$]'].toString().replace(',', '.'));
-    monthlyVolume[month] += parseFloat(row['Volumen [tn]'].toString().replace(',', '.'));
+    const month = row.fecha.getMonth();
+    monthlySales[month] += row.montoTotal;
+    monthlyVolume[month] += row.volumen;
   });
 
   const ctx = document.getElementById(containerId).getContext('2d');
