@@ -22,13 +22,23 @@ function formatNumber(value) {
 
 // Parsear fecha "2/1/2025" → Date object
 function parseDate(dateStr) {
+  if (!dateStr || typeof dateStr !== 'string') {
+    return new Date(); // Retorna fecha actual si es inválido
+  }
   const parts = dateStr.split('/');
-  return new Date(parts[2], parts[1] - 1, parts[0]);
+  if (parts.length !== 3) return new Date();
+  const day = parseInt(parts[0], 10);
+  const month = parseInt(parts[1], 10);
+  const year = parseInt(parts[2], 10);
+  if (isNaN(day) || isNaN(month) || isNaN(year)) return new Date();
+  return new Date(year, month - 1, day);
 }
 
 // Extraer familia de producto "NAZOE-009" → "NAZOE"
 function getProductFamily(product) {
-  return product.split('-')[0];
+  if (!product || typeof product !== 'string') return 'UNKNOWN';
+  const parts = product.split('-');
+  return parts[0] || 'UNKNOWN';
 }
 
 // Agregar datos por filtros

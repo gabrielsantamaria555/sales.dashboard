@@ -37,34 +37,36 @@ async function initDashboard() {
     }
 
 
-    // Procesar datos
-    processedData = rawData.map((row, index) => {
-      // Función auxiliar para convertir valores numéricos
-      const toNumber = (val) => {
-        if (typeof val === 'number') return val;
-        if (typeof val === 'string') {
-          const cleaned = val.replace(',', '.');
-          const num = parseFloat(cleaned);
-          return isNaN(num) ? 0 : num;
-        }
-        return 0;
-      };
+    // Procesar datos - Filtrar registros inválidos
+    processedData = rawData
+      .filter(row => row && row['Fecha Operación'] && row['Estado'] && row['Producto'])
+      .map((row, index) => {
+        // Función auxiliar para convertir valores numéricos
+        const toNumber = (val) => {
+          if (typeof val === 'number') return val;
+          if (typeof val === 'string') {
+            const cleaned = val.replace(',', '.');
+            const num = parseFloat(cleaned);
+            return isNaN(num) ? 0 : num;
+          }
+          return 0;
+        };
 
-      return {
-        id: index,
-        nroOperacion: row['Nro. Operación'],
-        fecha: parseDate(row['Fecha Operación']),
-        fechaStr: row['Fecha Operación'],
-        vendedor: row['Vendedor'],
-        cliente: row['Cliente'],
-        estado: row['Estado'],
-        region: row['Región'],
-        producto: row['Producto'],
-        volumen: toNumber(row['Volumen [tn]']),
-        precioUnitario: toNumber(row['Precio unitario [$/tn]']),
-        montoTotal: toNumber(row['Monto Total [$]'])
-      };
-    });
+        return {
+          id: index,
+          nroOperacion: row['Nro. Operación'],
+          fecha: parseDate(row['Fecha Operación']),
+          fechaStr: row['Fecha Operación'],
+          vendedor: row['Vendedor'] || 'SIN VENDEDOR',
+          cliente: row['Cliente'] || 'SIN CLIENTE',
+          estado: row['Estado'],
+          region: row['Región'] || 'SIN REGIÓN',
+          producto: row['Producto'],
+          volumen: toNumber(row['Volumen [tn]']),
+          precioUnitario: toNumber(row['Precio unitario [$/tn]']),
+          montoTotal: toNumber(row['Monto Total [$]'])
+        };
+      });
 
     console.log(`✓ Datos procesados: ${processedData.length} registros`);
     if (processedData.length > 0) {
