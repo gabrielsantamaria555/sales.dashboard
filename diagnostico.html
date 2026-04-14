@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diagnóstico Dashboard</title>
+    <style>
+        body { font-family: Arial, sans-serif; background: #1a1d23; color: #e8eaed; padding: 20px; }
+        h1 { color: #f4b942; }
+        .check { padding: 10px; margin: 5px 0; border-radius: 4px; }
+        .ok { background: #4caf50; color: white; }
+        .error { background: #f44336; color: white; }
+        .info { background: #2196f3; color: white; }
+        code { background: #2a2d33; padding: 4px 8px; border-radius: 2px; color: #ffd166; }
+    </style>
+</head>
+<body>
+    <h1>🔍 Diagnóstico Dashboard</h1>
+    <div id="output"></div>
+
+    <script>
+        const output = document.getElementById('output');
+        const log = (msg, type = 'info') => {
+            const div = document.createElement('div');
+            div.className = `check ${type}`;
+            div.innerHTML = msg;
+            output.appendChild(div);
+        };
+
+        console.clear();
+        console.log('=== INICIO DIAGNÓSTICO ===');
+
+        // 1. Verificar rutas
+        log('<strong>1. Verificando rutas de archivos...</strong>');
+        
+        const checkFile = async (url, name) => {
+            try {
+                const response = await fetch(url, { method: 'HEAD' });
+                if (response.ok) {
+                    log(`✅ ${name}: <code>${url}</code> - ENCONTRADO`, 'ok');
+                    console.log(`✅ ${url} - OK (${response.status})`);
+                } else {
+                    log(`❌ ${name}: <code>${url}</code> - No accesible (${response.status})`, 'error');
+                    console.log(`❌ ${url} - ${response.status}`);
+                }
+            } catch (e) {
+                log(`❌ ${name}: <code>${url}</code> - ERROR: ${e.message}`, 'error');
+                console.log(`❌ ${url} - ${e.message}`);
+            }
+        };
+
+        // 2. Verificar JSON específicamente
+        log('<strong>2. Verificando archivo de datos...</strong>');
+        checkFile('./data/sales-data.json', 'JSON Data')
+            .then(() => {
+                // Si el JSON existe, intentar cargarlo
+                fetch('./data/sales-data.json')
+                    .then(r => r.json())
+                    .then(data => {
+                        log(`✅ JSON parseado correctamente: ${data.length} registros`, 'ok');
+                        console.log(`✅ JSON válido: ${data.length} records`);
+                    })
+                    .catch(e => {
+                        log(`❌ Error parseando JSON: ${e.message}`, 'error');
+                        console.error('❌ JSON parse error:', e);
+                    });
+            });
+
+        // 3. Verificar scripts
+        log('<strong>3. Verificando scripts...</strong>');
+        checkFile('./js/utils.js', 'utils.js');
+        checkFile('./js/charts.js', 'charts.js');
+        checkFile('./js/dashboard.js', 'dashboard.js');
+
+        // 4. Verificar CSS
+        log('<strong>4. Verificando CSS...</strong>');
+        checkFile('./css/styles.css', 'styles.css');
+
+        // 5. Información del navegador
+        log('<strong>5. Información de la página...</strong>');
+        log(`URL actual: <code>${window.location.href}</code>`, 'info');
+        log(`Origen: <code>${window.location.origin}</code>`, 'info');
+        log(`Pathname: <code>${window.location.pathname}</code>`, 'info');
+
+        // 6. Verificar funciones globales
+        setTimeout(() => {
+            log('<strong>6. Funciones cargadas...</strong>');
+            log(`formatCurrency: ${typeof formatCurrency === 'function' ? '✅' : '❌'}`, 
+                typeof formatCurrency === 'function' ? 'ok' : 'error');
+            log(`createTimeSeriesChart: ${typeof createTimeSeriesChart === 'function' ? '✅' : '❌'}`, 
+                typeof createTimeSeriesChart === 'function' ? 'ok' : 'error');
+            log(`initDashboard: ${typeof initDashboard === 'function' ? '✅' : '❌'}`, 
+                typeof initDashboard === 'function' ? 'ok' : 'error');
+        }, 1000);
+    </script>
+
+    <!-- Importar scripts para verificación -->
+    <script src="./js/utils.js"></script>
+    <script src="./js/charts.js"></script>
+    <script>
+        // Esperar 2 segundos e intentar cargar dashboard
+        setTimeout(() => {
+            const script = document.createElement('script');
+            script.src = './js/dashboard.js';
+            script.onload = () => console.log('✅ dashboard.js cargado');
+            script.onerror = (e) => console.error('❌ Error cargando dashboard.js:', e);
+            document.body.appendChild(script);
+        }, 500);
+    </script>
+</body>
+</html>
