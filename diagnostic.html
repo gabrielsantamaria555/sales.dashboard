@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Diagnóstico Dashboard</title>
+  <style>
+    body { font-family: monospace; background: #222; color: #0f0; padding: 20px; }
+    .error { color: #f00; }
+    .success { color: #0f0; }
+    .info { color: #0ff; }
+    .log { border: 1px solid #0f0; padding: 10px; margin: 10px 0; }
+    strong { color: #ff0; }
+  </style>
+</head>
+<body>
+  <h1>🔍 Diagnóstico del Dashboard</h1>
+  <div id="output" class="log"></div>
+
+  <script>
+    const output = document.getElementById('output');
+    
+    function log(msg, type = 'info') {
+      const span = document.createElement('div');
+      span.className = type;
+      span.textContent = `[${new Date().toLocaleTimeString()}] ${msg}`;
+      output.appendChild(span);
+      console.log(msg);
+    }
+
+    // Prueba 1: Verificar ubicación
+    log('📍 URL actual: ' + window.location.href, 'info');
+    log('📍 Origen: ' + window.location.origin, 'info');
+
+    // Prueba 2: Intentar cargar JSON
+    log('⏳ Cargando ./data/sales-data.json...', 'info');
+    
+    fetch('./data/sales-data.json')
+      .then(response => {
+        if (!response.ok) throw new Error(`HTTP ${response.status}`);
+        log(`✓ Respuesta HTTP: ${response.status}`, 'success');
+        return response.json();
+      })
+      .then(data => {
+        log(`✓ JSON parseado correctamente`, 'success');
+        log(`✓ Total registros: ${data.length}`, 'success');
+        
+        if (data.length > 0) {
+          log(`✓ Ejemplo primer registro:`, 'info');
+          const first = data[0];
+          Object.keys(first).forEach(key => {
+            const val = first[key];
+            const type = typeof val;
+            log(`  ${key}: "${val}" (${type})`, 'info');
+          });
+        }
+      })
+      .catch(error => {
+        log(`✗ ERROR cargando datos: ${error.message}`, 'error');
+        log(`✗ Stack: ${error.stack}`, 'error');
+        
+        // Intentar GET manual
+        log('⏳ Intentando GET manual...', 'info');
+        const xhr = new XMLHttpRequest();
+        xhr.open('GET', './data/sales-data.json', true);
+        xhr.onload = () => {
+          log(`✓ XHR Status: ${xhr.status}`, 'info');
+          log(`✓ XHR Response length: ${xhr.responseText.length}`, 'info');
+          log(`✓ Primeros 200 caracteres: ${xhr.responseText.substring(0, 200)}`, 'info');
+        };
+        xhr.onerror = () => {
+          log(`✗ XHR Error: ${xhr.statusText}`, 'error');
+        };
+        xhr.send();
+      });
+
+    // Prueba 3: Listar archivos via fetch
+    setTimeout(() => {
+      log('⏳ Intentando listar directorio...', 'info');
+      fetch('./')
+        .then(r => r.text())
+        .then(html => {
+          const match = html.match(/href="([^"]*sales-data[^"]*)"/);
+          if (match) {
+            log(`✓ Archivo encontrado: ${match[1]}`, 'success');
+          } else {
+            log(`✗ sales-data.json no está listado en directorio`, 'error');
+          }
+        })
+        .catch(e => log(`✗ Error listando: ${e.message}`, 'error'));
+    }, 1000);
+
+  </script>
+</body>
+</html>

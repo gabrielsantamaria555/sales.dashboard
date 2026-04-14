@@ -22,27 +22,47 @@ async function initDashboard() {
 
   try {
     // Cargar datos
+    console.log('Cargando datos desde ./data/sales-data.json');
     const response = await fetch('./data/sales-data.json');
+    
+    if (!response.ok) {
+      throw new Error(`HTTP error! status: ${response.status}`);
+    }
+    
     rawData = await response.json();
     console.log(`✓ ${rawData.length} registros cargados`);
+    
+    if (!Array.isArray(rawData) || rawData.length === 0) {
+      throw new Error('Datos vacíos o formato incorrecto');
+    }
 
     // Procesar datos
-    processedData = rawData.map((row, index) => ({
-      id: index,
-      nroOperacion: row['Nro. Operación'],
-      fecha: parseDate(row['Fecha Operación']),
-      fechaStr: row['Fecha Operación'],
-      vendedor: row['Vendedor'],
-      cliente: row['Cliente'],
-      estado: row['Estado'],
-      region: row['Región'],
-      producto: row['Producto'],
-      volumen: parseFloat(row['Volumen [tn]'].toString().replace(',', '.')),
-      precioUnitario: parseFloat(row['Precio unitario [$/tn]'].toString().replace(',', '.')),
-      montoTotal: parseFloat(row['Monto Total [$]'].toString().replace(',', '.'))
-    }));
+    processedData = rawData.map((row, index) => {
+      // Función auxiliar para convertir valores numéricos
+      const toNumber = (val) => {
+        if (typeof val === 'number') return val;
+        if (typeof val === 'string') return parseFloat(val.replace(',', '.'));
+        return 0;
+      };
 
-    console.log('✓ Datos procesados');
+      return {
+        id: index,
+        nroOperacion: row['Nro. Operación'],
+        fecha: parseDate(row['Fecha Operación']),
+        fechaStr: row['Fecha Operación'],
+        vendedor: row['Vendedor'],
+        cliente: row['Cliente'],
+        estado: row['Estado'],
+        region: row['Región'],
+        producto: row['Producto'],
+        volumen: toNumber(row['Volumen [tn]']),
+        precioUnitario: toNumber(row['Precio unitario [$/tn]']),
+        montoTotal: toNumber(row['Monto Total [$]'])
+      };
+    });
+
+    console.log(`✓ Datos procesados: ${processedData.length} registros`);
+    console.log('✓ Primer registro:', processedData[0]);
 
     // Setup eventos y UI
     setupFilterSelects();
@@ -55,6 +75,7 @@ async function initDashboard() {
     console.log('✓ Dashboard listo');
   } catch (error) {
     console.error('Error inicializando dashboard:', error);
+    console.error('Stack:', error.stack);
   }
 }
 
