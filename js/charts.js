@@ -93,7 +93,7 @@ function createTimeSeriesChart(data, containerId = 'timeSeriesChart') {
           position: 'right',
           beginAtZero: true,
           ticks: {
-            callback: (value) => (value / 1000).toFixed(0) + 'k tn'
+            callback: (value) => value.toFixed(0) + ' tn'
           },
           grid: { display: false }
         },
